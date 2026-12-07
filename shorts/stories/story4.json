@@ -1,0 +1,94 @@
+{
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "-5%",
+  "music": "mystery",
+  "meta": {
+    "title": "📩 हर रात 12 बजे आता था एक ख़त… जो अगले दिन सच हो जाता था!",
+    "description": "हर रात ठीक बारह बजे दरवाज़े के नीचे एक अनजान ख़त… और उसमें लिखी हर बात अगले दिन सच! आख़िर ये ख़त लिखता कौन था? 😱\n\nयह एक Hindi mystery story (रहस्य कहानी) है। अंत का twist मिस मत कीजिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। आपके हिसाब से ख़त किसने लिखे थे? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #MysteryStory #हिंदीकहानी #रहस्य",
+    "tags": "hindi kahani, mystery story in hindi, suspense story hindi, रहस्य कहानी, हिंदी कहानी, anjaan khat, raat 12 baje ka khat, future letter story, animated story hindi, hindi cartoon story, hindi shorts, shorts story, kahani kothi, कहानी कोठी, mystery shorts, rahasya kahani, suspense kahani, hindi animated shorts",
+    "pinned_comment": "आपके हिसाब से ये ख़त किसने लिखे थे? 👇 अपना अंदाज़ा कमेंट में लिखिए!"
+  },
+  "thumb": {
+    "line1": "रात 12 बजे",
+    "line2": "का अनजान ख़त",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "हर रात ठीक बारह बजे मेरे दरवाज़े के नीचे एक ख़त आता था, और उसमें लिखी हर बात अगले दिन सच हो जाती थी!",
+      "theme": "night",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#ff6b9d",
+          "hair": "#1d1d1d",
+          "long_hair": true
+        }
+      ],
+      "prop": "door"
+    },
+    {
+      "text": "पहले ख़त में लिखा था: आज गैस बंद करके सोना। नेहा ने बात मानी, और सुबह पूरे मोहल्ले में गैस रिसने की ख़बर आई।",
+      "theme": "warm",
+      "mood": "neutral",
+      "chars": [
+        {
+          "shirt": "#ff6b9d",
+          "hair": "#1d1d1d",
+          "long_hair": true
+        }
+      ]
+    },
+    {
+      "text": "दूसरे ख़त में लिखा था: कल लिफ़्ट से मत जाना। अगले दिन लिफ़्ट बीच में अटक गई। नेहा डर गई: ये ख़त आख़िर लिखता कौन है?",
+      "theme": "dark",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#ff6b9d",
+          "hair": "#1d1d1d",
+          "long_hair": true
+        }
+      ]
+    },
+    {
+      "text": "उसने रात भर जागकर दरवाज़े पर नज़र रखी। बारह बजे ख़त सरका, उसने झट से दरवाज़ा खोला। बाहर कोई नहीं था।",
+      "theme": "night",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#ff6b9d",
+          "hair": "#1d1d1d",
+          "long_hair": true
+        }
+      ],
+      "prop": "door"
+    },
+    {
+      "text": "पर ख़त की लिखावट जानी-पहचानी थी। वो उसकी अपनी थी! नीचे लिखा था: मैं तुम्हारा आने वाला कल हूँ। कल सुबह जो फ़ोन आए, उसे मत उठाना।",
+      "theme": "dark",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#ff6b9d",
+          "hair": "#1d1d1d",
+          "long_hair": true
+        }
+      ]
+    },
+    {
+      "text": "अगली सुबह फ़ोन बजा। स्क्रीन पर नाम चमक रहा था: नेहा। यानी उसका अपना नंबर!",
+      "theme": "dawn",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#ff6b9d",
+          "hair": "#1d1d1d",
+          "long_hair": true
+        }
+      ]
+    }
+  ]
+}

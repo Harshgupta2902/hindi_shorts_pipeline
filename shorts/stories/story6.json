@@ -1,0 +1,115 @@
+{
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "-8%",
+  "music": "emotional",
+  "meta": {
+    "title": "👟 पापा की पुरानी चप्पल से मुझे शर्म आती थी… फिर मिली वो डायरी 😭",
+    "description": "पाँच साल से एक ही चप्पल पहनने वाले पापा से बेटे को शर्म आती थी… जब तक उसने अलमारी में रखी वो पुरानी डायरी नहीं खोली। 🥹\n\nमाँ-बाप का त्याग कभी दिखता नहीं। ये Hindi emotional story (भावुक कहानी) आपको अपने पापा की याद दिला देगी।\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 अच्छी लगे तो अपने पापा को शेयर कीजिए और लाइक करें। आपके पापा ने आपके लिए क्या छोड़ा? कमेंट में बताइए।",
+    "hashtags": "#Shorts #EmotionalStory #HindiKahani #दिलछूनेवालीकहानी #PapaKiKahani",
+    "tags": "emotional story hindi, papa ki kahani, पापा की कहानी, heart touching story, दिल छू लेने वाली कहानी, hindi moral story, hindi kahani, father son story hindi, emotional kahani, sad story hindi, animated story hindi, hindi shorts, kahani shorts, kahani kothi, कहानी कोठी, bhavuk kahani, papa ki chappal",
+    "pinned_comment": "आपके पापा ने आपके लिए कौन-सा त्याग किया, जो आपको बाद में समझ आया? 🥹 कमेंट में बताइए।"
+  },
+  "thumb": {
+    "line1": "पापा की",
+    "line2": "पुरानी चप्पल",
+    "mood": "sad",
+    "mouth": 0
+  },
+  "scenes": [
+    {
+      "text": "पापा की चप्पल पाँच साल से एक ही थी, और मुझे उससे शर्म आती थी।",
+      "theme": "day",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#118ab2",
+          "hair": "#111",
+          "x": 0.28,
+          "talks": true
+        },
+        {
+          "skin": "#d9a066",
+          "shirt": "#6b705c",
+          "hair": "#bbbbbb",
+          "x": 0.72,
+          "talks": false
+        }
+      ]
+    },
+    {
+      "text": "स्कूल के सालाना दिन पर पापा वही घिसी हुई चप्पल पहनकर आए। दोस्त हँसे, और समीर ने घर आकर कह दिया: आप आइंदा मेरे स्कूल मत आना।",
+      "theme": "warm",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#118ab2",
+          "hair": "#111",
+          "x": 0.28,
+          "talks": true
+        },
+        {
+          "skin": "#d9a066",
+          "shirt": "#6b705c",
+          "hair": "#bbbbbb",
+          "x": 0.72,
+          "talks": false
+        }
+      ]
+    },
+    {
+      "text": "पापा कुछ नहीं बोले, बस हल्के से मुस्कुरा दिए। उस रात समीर ने उन्हें अकेले छत पर बैठे देखा।",
+      "theme": "night",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#118ab2",
+          "hair": "#111"
+        }
+      ]
+    },
+    {
+      "text": "सालों बाद समीर इंजीनियर बना। पहली तनख़्वाह से उसने पापा के लिए नए जूते ख़रीदे, और उनकी पुरानी अलमारी खोली।",
+      "theme": "day",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#118ab2",
+          "hair": "#111"
+        }
+      ],
+      "prop": "box"
+    },
+    {
+      "text": "वहाँ एक पुरानी डायरी रखी थी। हर महीने के पन्ने पर एक ही बात लिखी थी: इस महीने भी चप्पल नहीं, समीर की फ़ीस।",
+      "theme": "dawn",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#118ab2",
+          "hair": "#111"
+        }
+      ],
+      "prop": "box"
+    },
+    {
+      "text": "समीर की आँखें भर आईं। उसने जूते एक तरफ़ रखे, और पापा की उसी पुरानी चप्पल को सबसे क़ीमती तोहफ़ा बनाकर सजा दिया।",
+      "theme": "warm",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#118ab2",
+          "hair": "#111",
+          "x": 0.28,
+          "talks": true
+        },
+        {
+          "skin": "#d9a066",
+          "shirt": "#6b705c",
+          "hair": "#bbbbbb",
+          "x": 0.72,
+          "talks": false
+        }
+      ]
+    }
+  ]
+}
