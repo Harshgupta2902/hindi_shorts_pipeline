@@ -202,3 +202,9 @@ shorts\
 Claude does **not** remember earlier chats across accounts. This folder is the memory. Paste the block below as your first message, then attach `README.md`, `STORY_LOG.md` and `shorts.py` (or open `C:\Codebase\shorts` in Claude Code / Cowork).
 
 > I run a Hindi storytelling YouTube Shorts channel. The folder `C:\Codebase\shorts` has a renderer (`shorts.py`) that turns story JSON files into 1080x1920 MP4s with Hindi edge-tts voice, animated 2D scenes, captions and music. Read `README.md`, `STORY_LOG.md` and one example in `stories\`. Each day I need 3 new original stories (mystery, horror, emotional twist), 35–60 seconds, natural Devanagari Hindi, strong 2-second hook, surprising ending. Do not repeat anything in `STORY_LOG.md`. For each story give me: the complete JSON in the same format, plus the title with emojis, SEO description, hashtags and tags inside `meta`. Be honest about anything you cannot do (for example, rendering needs internet access to Microsoft's voice service). After I confirm, add the new stories to `STORY_LOG.md`.
+
+
+
+
+
+use this to generate vide0: ./render.sh stories/story2.json
