@@ -1,0 +1,97 @@
+{
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "-3%",
+  "music": "mystery",
+  "meta": {
+    "title": "⏰ उल्टी चलती घड़ी का रहस्य… 30 दिन बाद क्या हुआ?",
+    "description": "कबाड़ी से 50 रुपये में ख़रीदी गई एक पुरानी घड़ी, पीछे चमकती 30 दिन की उल्टी गिनती… और आख़िरी दिन दरवाज़े पर कौन खड़ा था? 😱\n\nयह एक Hindi mystery story (रहस्य कहानी) है। अंत तक देखिए, क्योंकि twist आपको चौंका देगा!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। आपको क्या लगता है, घड़ी में क्या था? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #MysteryStory #हिंदीकहानी #रहस्य",
+    "tags": "hindi kahani, hindi story, mystery story in hindi, suspense story hindi, रहस्य कहानी, हिंदी कहानी, ulti ghadi, ulti chalti ghadi, animated story hindi, hindi cartoon story, hindi shorts, shorts story, kahani kothi, कहानी कोठी, mystery shorts, suspense kahani, rahasya kahani, hindi animated shorts, short story hindi",
+    "pinned_comment": "आपको क्या लगता है, घड़ी के अंदर क्या था? 👇 सही अंदाज़ा लगाने वालों को पिन करेंगे!"
+  },
+  "scenes": [
+    {
+      "text": "इस घड़ी की सुइयाँ उल्टी चलती हैं, और कल शाम छह बजे ये शून्य पर पहुँच जाएँगी!",
+      "theme": "night",
+      "prop": "clock",
+      "reverse": true,
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#3a86ff"
+        }
+      ]
+    },
+    {
+      "text": "आरव ने इसे कबाड़ी से सिर्फ़ पचास रुपये में ख़रीदा था। घर आते ही घड़ी के पीछे एक गिनती चमकी: तीस दिन।",
+      "theme": "warm",
+      "prop": "clock",
+      "reverse": true,
+      "mood": "neutral",
+      "chars": [
+        {
+          "shirt": "#3a86ff"
+        }
+      ]
+    },
+    {
+      "text": "हर दिन एक अंक घटता गया। आरव डर गया। उसने घड़ी फेंक दी, पर वो हर सुबह उसकी मेज़ पर वापस मिलती।",
+      "theme": "dark",
+      "prop": "clock",
+      "reverse": true,
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#3a86ff"
+        }
+      ]
+    },
+    {
+      "text": "तीसवें दिन, ठीक छह बजे, घड़ी रुक गई। दरवाज़े की घंटी बजी।",
+      "theme": "night",
+      "prop": "door",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#3a86ff"
+        }
+      ]
+    },
+    {
+      "text": "बाहर एक महिला खड़ी थी। उसने काँपते हाथों से घड़ी खोली। अंदर एक चाबी और एक चिट्ठी थी: बेटी, जब ये घड़ी रुके, समझना मैं तुम्हारे लिए सब छोड़ गया हूँ।",
+      "theme": "dawn",
+      "prop": "box",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#3a86ff",
+          "x": 0.3,
+          "talks": false
+        },
+        {
+          "shirt": "#c9184a",
+          "long_hair": true,
+          "x": 0.7,
+          "mood": "sad",
+          "talks": true
+        }
+      ]
+    },
+    {
+      "text": "आरव ने बस एक पुरानी घड़ी नहीं ख़रीदी थी। वो एक पिता का आख़िरी वादा थी।",
+      "theme": "dawn",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#3a86ff"
+        }
+      ]
+    }
+  ],
+  "thumb": {
+    "line1": "उल्टी घड़ी",
+    "line2": "कल शाम 6 बजे?",
+    "mood": "scared",
+    "mouth": 5
+  }
+}

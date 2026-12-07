@@ -1,0 +1,108 @@
+{
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "-5%",
+  "music": "horror",
+  "meta": {
+    "title": "🛗 लिफ़्ट में तीसरी मंज़िल का बटन… बिल्डिंग में हैं सिर्फ़ 2 मंज़िलें! 😨",
+    "description": "रात के 2 बजे लिफ़्ट में एक ऐसा बटन मिला जो वहाँ होना ही नहीं चाहिए था… रोहन ने उसे दबा दिया। आगे जो हुआ, अकेले मत देखिए! 😱\n\nयह एक Hindi horror story (डरावनी कहानी) है। ⚠️ डरावनी सामग्री: बच्चों के लिए नहीं।\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। अगर आप रोहन की जगह होते तो क्या बटन दबाते? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiHorror #डरावनीकहानी #HorrorStory #Thriller",
+    "tags": "hindi horror story, darawani kahani, डरावनी कहानी, horror story in hindi, lift horror story, scary story hindi, hindi thriller, bhoot ki kahani, bhutiya kahani, animated horror hindi, hindi horror shorts, horror shorts, kahani kothi, कहानी कोठी, night horror story, haunted lift, hindi scary shorts",
+    "pinned_comment": "अगर आप रोहन की जगह होते, तो क्या वो बटन दबाते? 😨 हाँ या ना, कमेंट में बताइए!"
+  },
+  "scenes": [
+    {
+      "text": "हमारी बिल्डिंग में सिर्फ़ दो मंज़िलें हैं, तो फिर लिफ़्ट में तीसरी मंज़िल का बटन कहाँ से आया?",
+      "theme": "horror",
+      "prop": "door",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#2a9d8f",
+          "hair": "#111"
+        }
+      ]
+    },
+    {
+      "text": "रोहन रात दो बजे ऑफ़िस से लौटा था। थका हुआ था, पर उस बटन को देखकर उसकी नींद उड़ गई। उसने सोचा, किसी ने मज़ाक किया होगा।",
+      "theme": "dark",
+      "mood": "neutral",
+      "chars": [
+        {
+          "shirt": "#2a9d8f",
+          "hair": "#111"
+        }
+      ]
+    },
+    {
+      "text": "जिज्ञासा में उसने बटन दबा दिया। लिफ़्ट ऊपर गई, बहुत ऊपर। इतनी देर तक कि रोहन की साँसें तेज़ हो गईं।",
+      "theme": "horror",
+      "prop": "door",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#2a9d8f",
+          "hair": "#111"
+        }
+      ]
+    },
+    {
+      "text": "दरवाज़ा खुला तो सामने बिल्कुल उसके फ़्लैट जैसा गलियारा था। पर हर दीवार पर रोहन की अपनी तस्वीरें टँगी थीं। हर तस्वीर में उसके चेहरे पर डर था।",
+      "theme": "horror",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#2a9d8f",
+          "hair": "#111"
+        }
+      ]
+    },
+    {
+      "text": "आख़िरी दरवाज़े के पीछे से किसी ने धीमे से कहा: आ गए? इस बार देर क्यों की?",
+      "theme": "dark",
+      "prop": "door",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#2a9d8f",
+          "hair": "#111",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "skin": "#1a1a1a",
+          "shirt": "#0b0b0b",
+          "hair": "#000",
+          "x": 0.72,
+          "mood": "neutral",
+          "talks": true
+        }
+      ]
+    },
+    {
+      "text": "रोहन पलटा, तो लिफ़्ट ग़ायब थी। और दीवार पर लाल अक्षरों में लिखा था: तेरहवीं बार स्वागत है।",
+      "theme": "dark",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#2a9d8f",
+          "hair": "#111",
+          "x": 0.28
+        },
+        {
+          "skin": "#1a1a1a",
+          "shirt": "#0b0b0b",
+          "hair": "#000",
+          "x": 0.72,
+          "mood": "neutral",
+          "talks": false
+        }
+      ]
+    }
+  ],
+  "thumb": {
+    "line1": "तीसरी मंज़िल",
+    "line2": "का बटन!",
+    "mood": "scared",
+    "mouth": 5
+  }
+}

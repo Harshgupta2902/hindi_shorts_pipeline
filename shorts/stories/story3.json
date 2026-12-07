@@ -1,0 +1,111 @@
+{
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "-8%",
+  "music": "emotional",
+  "meta": {
+    "title": "🫓 आधी रोटी का क़र्ज़… अम्मा ने पूरी ज़िंदगी चुकाया 😭",
+    "description": "एक बच्चे ने रोज़ एक बूढ़ी अम्मा को अपनी आधी रोटी दी… सालों बाद एक लोहे के डिब्बे ने सबको रुला दिया। 🥹\n\nदयालुता कभी बेकार नहीं जाती। ये Hindi emotional story (भावुक कहानी) आपके दिल को छू लेगी।\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 अच्छी लगे तो अपने किसी अपने को शेयर कीजिए और लाइक करें। आपकी ज़िंदगी में ऐसा कोई \"अम्मा\" है? कमेंट में बताइए।",
+    "hashtags": "#Shorts #EmotionalStory #HindiKahani #दिलछूनेवालीकहानी #Motivation",
+    "tags": "emotional story hindi, heart touching story, दिल छू लेने वाली कहानी, hindi moral story, hindi kahani, aadhi roti, amma ki kahani, emotional kahani, sad story hindi, animated story hindi, hindi shorts, kahani shorts, kahani kothi, कहानी कोठी, inspirational story hindi, twist story hindi, bhavuk kahani"
+  },
+  "scenes": [
+    {
+      "text": "मेरे पास सिर्फ़ एक रोटी थी, और एक बूढ़ी अम्मा ने उसमें से आधी माँग ली।",
+      "theme": "day",
+      "mood": "neutral",
+      "chars": [
+        {
+          "shirt": "#f4a261",
+          "x": 0.28,
+          "talks": true
+        },
+        {
+          "skin": "#e0ac69",
+          "shirt": "#8d99ae",
+          "hair": "#d9d9d9",
+          "long_hair": true,
+          "x": 0.72,
+          "talks": false
+        }
+      ]
+    },
+    {
+      "text": "कबीर के घर में खाना कम था, फिर भी वो स्कूल जाते समय रोज़ अम्मा को अपनी आधी रोटी दे देता था। अम्मा बस मुस्कुराकर उसके सिर पर हाथ रख देतीं।",
+      "theme": "warm",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#f4a261",
+          "x": 0.28,
+          "talks": true
+        },
+        {
+          "skin": "#e0ac69",
+          "shirt": "#8d99ae",
+          "hair": "#d9d9d9",
+          "long_hair": true,
+          "x": 0.72,
+          "talks": false
+        }
+      ]
+    },
+    {
+      "text": "एक दिन अम्मा ने उसे लोहे का एक छोटा डिब्बा दिया और कहा: बड़े होकर खोलना, बेटा।",
+      "theme": "warm",
+      "prop": "box",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#f4a261",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "skin": "#e0ac69",
+          "shirt": "#8d99ae",
+          "hair": "#d9d9d9",
+          "long_hair": true,
+          "x": 0.72,
+          "talks": true
+        }
+      ]
+    },
+    {
+      "text": "सालों बीत गए। कबीर के पास कॉलेज की फ़ीस के पैसे नहीं थे। तभी उसे उस डिब्बे की याद आई।",
+      "theme": "night",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#f4a261"
+        }
+      ]
+    },
+    {
+      "text": "डिब्बे में एक पासबुक थी, कबीर के नाम की। अम्मा ने रद्दी बेचकर एक-एक रुपया जोड़ा था। साथ में एक पर्ची थी: तूने मुझे आधी रोटी दी थी, मैं तुझे पूरी ज़िंदगी लौटाऊँगी।",
+      "theme": "dawn",
+      "prop": "box",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#f4a261"
+        }
+      ]
+    },
+    {
+      "text": "कबीर फूट-फूटकर रो पड़ा, क्योंकि अम्मा अब इस दुनिया में नहीं थीं।",
+      "theme": "dark",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#f4a261"
+        }
+      ]
+    }
+  ],
+  "thumb": {
+    "line1": "आधी रोटी",
+    "line2": "का क़र्ज़",
+    "mood": "sad",
+    "mouth": 0
+  }
+}
