@@ -1,0 +1,4 @@
+# render output and logs
+shorts/out/
+shorts/render.log
+__pycache__/
