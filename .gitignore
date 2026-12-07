@@ -5,3 +5,7 @@ __pycache__/
 
 
 tools/
+# YouTube credentials
+shorts/client_secret.json
+shorts/token.json
+shorts/out/*_uploaded.json

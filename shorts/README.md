@@ -208,3 +208,4 @@ Claude does **not** remember earlier chats across accounts. This folder is the m
 
 
 use this to generate vide0: ./render.sh stories/story2.json
+use this to upload video: python upload.py stories/story1.json
