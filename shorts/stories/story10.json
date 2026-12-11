@@ -1,0 +1,82 @@
+{
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "-6%",
+  "music": "mystery",
+  "meta": {
+    "title": "🚆 वो ट्रेन जो कभी नहीं रुकती थी… पर आज सिर्फ़ उसके लिए रुकी!",
+    "description": "रोज़ रात गुज़रने वाली एक ट्रेन, जो किसी स्टेशन पर नहीं रुकती… पर उस रात कमल के सामने रुक गई। आगे क्या हुआ? 😱\n\nयह एक Hindi mystery story (रहस्य कहानी) है। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। अगर ऐसी ट्रेन आपके सामने रुके, तो क्या आप चढ़ेंगे? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #MysteryStory #रहस्य #हिंदीकहानी",
+    "tags": "mystery train story, raat ki train, ghost train hindi, hindi kahani, mystery story in hindi, suspense story hindi, रहस्य कहानी, हिंदी कहानी, rahasya kahani, suspense kahani, animated story hindi, hindi cartoon story, hindi shorts, shorts story, kahani kothi, कहानी कोठी",
+    "pinned_comment": "अगर ऐसी ट्रेन आपके सामने रुके, तो क्या आप चढ़ेंगे? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "न रुकने वाली",
+    "line2": "ट्रेन",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "हमारे स्टेशन से रोज़ रात, एक ट्रेन गुज़रती थी… जो कभी नहीं रुकती थी। उस रात… वो रुक गई।",
+      "theme": "night",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#3a86ff"
+        }
+      ]
+    },
+    {
+      "text": "दरवाज़े पर खड़े टिकट चेकर ने कहा… बेटा, तुम्हारी सीट पक्की है। बस चढ़ जाओ। कमल ने, बिना सोचे क़दम रखा।",
+      "theme": "dark",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#3a86ff",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#6b705c",
+          "hair": "#d9d9d9",
+          "skin": "#e0ac69",
+          "x": 0.72,
+          "talks": true
+        }
+      ]
+    },
+    {
+      "text": "डिब्बे में सारे यात्री चुपचाप बैठे थे… और सबके हाथ में, बहुत पुराने अख़बार थे। हर अख़बार की तारीख़ एक ही थी।",
+      "theme": "horror",
+      "prop": "letter",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#3a86ff"
+        }
+      ]
+    },
+    {
+      "text": "सुबह ट्रेन रुकी, तो कमल अपने ही स्टेशन पर था। पर स्टेशन बदल चुका था… और दीवार के पोस्टर भी।",
+      "theme": "dawn",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#3a86ff"
+        }
+      ]
+    },
+    {
+      "text": "घर पर किसी और का नाम था। पड़ोसी ने उसे देखकर, काँपती आवाज़ में कहा… कमल? वो तो सालों पहले, उसी ट्रेन में बैठे थे।",
+      "theme": "dark",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#3a86ff"
+        }
+      ]
+    }
+  ],
+  "pitch": "+0Hz",
+  "scene_pad": 0.5
+}

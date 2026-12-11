@@ -1,0 +1,83 @@
+{
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "-10%",
+  "music": "emotional",
+  "meta": {
+    "title": "🍱 माँ का टिफ़िन रोज़ ख़ाली लौटता था… बेटे ने एक दिन पीछा किया 😭",
+    "description": "माँ का टिफ़िन हर दिन साफ़ ख़ाली लौटता था, पर आर्यन ने कभी उन्हें खाते नहीं देखा। एक दिन उसने पीछा किया… और जो देखा, उसने उसे रुला दिया। 🥹\n\nयह एक Hindi emotional story (भावुक कहानी) है। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। आपकी माँ ने आपके लिए कौन-सा छोटा-सा त्याग किया है? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #EmotionalStory #दिलछूनेवालीकहानी #हिंदीकहानी",
+    "tags": "maa ka tiffin, maa ki kahani, emotional maa story hindi, emotional story hindi, heart touching story, दिल छू लेने वाली कहानी, hindi moral story, hindi kahani, emotional kahani, bhavuk kahani, sad story hindi, animated story hindi, hindi shorts, kahani shorts, kahani kothi, कहानी कोठी",
+    "pinned_comment": "आपकी माँ ने आपके लिए कौन-सा छोटा-सा त्याग किया है? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "माँ का",
+    "line2": "ख़ाली टिफ़िन",
+    "mood": "sad",
+    "mouth": 0
+  },
+  "scenes": [
+    {
+      "text": "आर्यन की माँ का टिफ़िन… हर रोज़ ऑफ़िस से बिल्कुल साफ़ ख़ाली लौटता था। पर आर्यन ने कभी, माँ को खाते नहीं देखा।",
+      "theme": "day",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#06d6a0"
+        }
+      ]
+    },
+    {
+      "text": "एक दिन वो चुपचाप, माँ के ऑफ़िस पहुँचा। माँ बाहर पेड़ के नीचे बैठी थीं… और अपनी रोटी, दो भूखे बच्चों में बाँट रही थीं।",
+      "theme": "warm",
+      "mood": "soft",
+      "chars": [
+        {
+          "shirt": "#06d6a0"
+        }
+      ]
+    },
+    {
+      "text": "आर्यन की आँखें भर आईं। उसने कुछ नहीं कहा… और घर लौट आया। अगली सुबह, वो माँ से पहले उठ गया।",
+      "theme": "dawn",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#06d6a0"
+        }
+      ]
+    },
+    {
+      "text": "उसने पहली बार, टेढ़ी-मेढ़ी रोटियाँ बनाईं… और माँ का टिफ़िन लगाया। फिर उसमें दो डिब्बे और रख दिए।",
+      "theme": "warm",
+      "prop": "box",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#06d6a0"
+        }
+      ]
+    },
+    {
+      "text": "शाम को टिफ़िन में एक पर्ची मिली… आज पहली बार पेट भरकर खाया। आर्यन ने फ़ोन किया, तो माँ… चुपचाप रो रही थीं।",
+      "theme": "dawn",
+      "prop": "letter",
+      "mood": "soft",
+      "chars": [
+        {
+          "shirt": "#06d6a0",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#ef476f",
+          "long_hair": true,
+          "hair": "#1d1d1d",
+          "x": 0.72,
+          "talks": true
+        }
+      ]
+    }
+  ],
+  "pitch": "-4Hz",
+  "scene_pad": 0.55
+}

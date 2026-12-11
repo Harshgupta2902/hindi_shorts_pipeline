@@ -1,0 +1,84 @@
+{
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "-6%",
+  "music": "mystery",
+  "meta": {
+    "title": "📚 उस किताब का एक पन्ना हर रात ग़ायब हो जाता था… और फिर जो मिला!",
+    "description": "पुरानी लाइब्रेरी की एक किताब से हर रात एक पन्ना ग़ायब होता था… और जब राज़ खुला, तो इशिता के होश उड़ गए! 😱\n\nयह एक Hindi mystery story (रहस्य कहानी) है। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। आपके हिसाब से पन्ने कौन ले जाता था? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #MysteryStory #रहस्य #हिंदीकहानी",
+    "tags": "library mystery, purani library ki kahani, gayab pannay, hindi kahani, mystery story in hindi, suspense story hindi, रहस्य कहानी, हिंदी कहानी, rahasya kahani, suspense kahani, animated story hindi, hindi cartoon story, hindi shorts, shorts story, kahani kothi, कहानी कोठी",
+    "pinned_comment": "आपके हिसाब से पन्ने कौन ले जाता था? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "ग़ायब होते",
+    "line2": "पन्ने",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "पुरानी लाइब्रेरी की एक किताब से… हर रात एक पन्ना ग़ायब हो जाता था। और किसी को, पता तक नहीं चलता था।",
+      "theme": "dark",
+      "prop": "box",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#e76f51",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "लाइब्रेरियन इशिता ने, रात भर वहीं रुककर पहरा देने का फ़ैसला किया। घड़ी ने जैसे ही बारह बजाए… किताब खुद हिली।",
+      "theme": "night",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#e76f51",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "पन्ने हवा में उठे… और दीवार की तरफ़ उड़ चले। दीवार में एक छिपा हुआ दरवाज़ा था, जिसने धीरे से खुलना शुरू किया।",
+      "theme": "horror",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#e76f51",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "अंदर एक छोटा सा कमरा था… जहाँ सारे ग़ायब पन्ने क़रीने से जुड़े रखे थे। वो एक अधूरी कहानी थी।",
+      "theme": "dark",
+      "prop": "door",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#e76f51",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "आख़िरी लाइन थी… इस कहानी की नायिका ने इसे पढ़ लिया है। इशिता पलटी… तो दरवाज़ा ग़ायब था। और किताब में, उसका नाम लिख चुका था।",
+      "theme": "horror",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#e76f51",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    }
+  ],
+  "pitch": "+0Hz",
+  "scene_pad": 0.5
+}

@@ -1,0 +1,93 @@
+{
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "-11%",
+  "music": "emotional",
+  "meta": {
+    "title": "🐷 गुल्लक के 843 रुपये और पापा का ऑपरेशन… चिंकी ने जो किया 😭",
+    "description": "नई गुड़िया के लिए जोड़े गए 843 रुपये, और पापा के ऑपरेशन के लिए कम पड़ते पैसे… नन्ही चिंकी ने एक फ़ैसला लिया, जिसने पूरे अस्पताल को रुला दिया। 🥹\n\nयह एक Hindi emotional story (भावुक कहानी) है। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। क्या आपने कभी अपनी सबसे प्यारी चीज़ किसी के लिए छोड़ी है? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #EmotionalStory #दिलछूनेवालीकहानी #हिंदीकहानी",
+    "tags": "gullak ki kahani, beti papa emotional story, chinki ki kahani, emotional story hindi, heart touching story, दिल छू लेने वाली कहानी, hindi moral story, hindi kahani, emotional kahani, bhavuk kahani, sad story hindi, animated story hindi, hindi shorts, kahani shorts, kahani kothi, कहानी कोठी",
+    "pinned_comment": "क्या आपने कभी अपनी सबसे प्यारी चीज़ किसी के लिए छोड़ी है? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "गुल्लक के",
+    "line2": "843 रुपये",
+    "mood": "sad",
+    "mouth": 0
+  },
+  "scenes": [
+    {
+      "text": "चिंकी की गुल्लक में… पूरे आठ सौ तैंतालीस रुपये थे। जो उसने, नई गुड़िया के लिए जोड़े थे।",
+      "theme": "day",
+      "mood": "happy",
+      "prop": "box",
+      "chars": [
+        {
+          "shirt": "#ff9f1c",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "एक रात उसने सुना… पापा के ऑपरेशन के लिए पैसे कम पड़ रहे हैं। माँ चुपचाप रो रही थीं… और पापा बिस्तर पर लेटे, सब सुन रहे थे।",
+      "theme": "night",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#ff9f1c",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "सुबह चिंकी ने, बिना किसी को बताए अपनी गुल्लक तोड़ दी… और सारे सिक्के एक थैली में भरकर, अस्पताल के काउंटर पर रख आई।",
+      "theme": "dawn",
+      "mood": "sad",
+      "prop": "box",
+      "chars": [
+        {
+          "shirt": "#ff9f1c",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "काउंटर वाली दीदी ने पूछा… बेटा, ये किसके लिए है? चिंकी बोली। मेरे पापा के लिए। मेरे पास… इतने ही हैं।",
+      "theme": "warm",
+      "mood": "soft",
+      "chars": [
+        {
+          "shirt": "#ff9f1c",
+          "long_hair": true,
+          "hair": "#1d1d1d",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#8d99ae",
+          "long_hair": true,
+          "hair": "#1d1d1d",
+          "x": 0.72,
+          "talks": true
+        }
+      ]
+    },
+    {
+      "text": "ये बात पूरे अस्पताल में फैल गई। डॉक्टरों, नर्सों और मोहल्ले वालों ने मिलकर, बाक़ी पैसे जमा कर दिए… और पापा की सर्जरी, मुफ़्त हो गई।",
+      "theme": "dawn",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#ff9f1c",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    }
+  ],
+  "pitch": "-5Hz",
+  "scene_pad": 0.55
+}

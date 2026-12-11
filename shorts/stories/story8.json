@@ -1,0 +1,81 @@
+{
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "-5%",
+  "music": "horror",
+  "meta": {
+    "title": "🔔 बंद स्कूल की घंटी रोज़ शाम 4 बजे बजती है… अंदर झाँका तो रोल नंबर 13!",
+    "description": "बीस साल से बंद स्कूल की घंटी रोज़ अपने आप बजती है। अर्जुन ने अंदर झाँका… और फिर वो कभी पहले जैसा नहीं रहा! 😱\n\nयह एक Hindi horror story (डरावनी कहानी) है। ⚠️ डरावनी सामग्री: बच्चों के लिए नहीं। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। क्या आप उस स्कूल के अंदर जाने की हिम्मत करते? हाँ या ना, कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #HindiHorror #डरावनीकहानी #हिंदीकहानी",
+    "tags": "school horror story hindi, band school ki ghanti, roll number 13, hindi horror story, darawani kahani, डरावनी कहानी, horror story in hindi, bhutiya kahani, scary story hindi, hindi thriller, animated horror hindi, hindi horror shorts, horror shorts, kahani kothi, कहानी कोठी",
+    "pinned_comment": "क्या आप उस स्कूल के अंदर जाने की हिम्मत करते? हाँ या ना, कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "बंद स्कूल",
+    "line2": "रोल नंबर 13",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "हमारे बंद पड़े स्कूल की घंटी… रोज़ शाम चार बजे अपने आप बजती है। जबकि वहाँ, बीस साल से कोई नहीं पढ़ता।",
+      "theme": "horror",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#e63946"
+        }
+      ]
+    },
+    {
+      "text": "एक शाम, अर्जुन ने हिम्मत करके खिड़की से झाँका। अंदर क्लास भरी हुई थी… और सारे बच्चे, उसकी तरफ़ देख रहे थे।",
+      "theme": "dark",
+      "prop": "window",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#e63946"
+        }
+      ]
+    },
+    {
+      "text": "मास्टरजी ने बिना पलटे कहा… अर्जुन, तुम देर से आए हो। तुम्हारा रोल नंबर… तेरह है। बैठ जाओ।",
+      "theme": "horror",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#e63946",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#6b705c",
+          "x": 0.72,
+          "talks": true
+        }
+      ]
+    },
+    {
+      "text": "मास्टरजी ने हाज़िरी रजिस्टर आगे बढ़ाया। बीस साल पुरानी तारीख़ में… तेरहवें नंबर पर, अर्जुन का नाम पहले से लिखा था।",
+      "theme": "dark",
+      "prop": "letter",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#e63946"
+        }
+      ]
+    },
+    {
+      "text": "अर्जुन भागकर बाहर आ गया। पर तब से, हर शाम चार बजे… उसके अपने घर की घंटी बजती है। और कोई, दरवाज़ा खोलने कहता है।",
+      "theme": "night",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#e63946"
+        }
+      ]
+    }
+  ],
+  "pitch": "+2Hz",
+  "scene_pad": 0.5
+}

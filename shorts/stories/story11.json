@@ -1,0 +1,79 @@
+{
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "-5%",
+  "music": "horror",
+  "meta": {
+    "title": "🚌 रात की आख़िरी बस में कोई सवारी नहीं थी… फिर पीछे की सीट पर कौन था? 😨",
+    "description": "कंडक्टर कहता रहा कि बस में कोई नहीं है… पर पीछे की सीट पर एक औरत बैठी थी। रात की इस बस का सच जानकर रूह काँप जाएगी! 😱\n\nयह एक Hindi horror story (डरावनी कहानी) है। ⚠️ डरावनी सामग्री: बच्चों के लिए नहीं। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। क्या आप आख़िरी बस में अकेले सफ़र करने की हिम्मत करेंगे? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #HindiHorror #डरावनीकहानी #हिंदीकहानी",
+    "tags": "last bus horror story, raat ki bus, ghost bus hindi, hindi horror story, darawani kahani, डरावनी कहानी, horror story in hindi, bhutiya kahani, scary story hindi, hindi thriller, animated horror hindi, hindi horror shorts, horror shorts, kahani kothi, कहानी कोठी",
+    "pinned_comment": "क्या आप आख़िरी बस में अकेले सफ़र करने की हिम्मत करेंगे? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "आख़िरी बस",
+    "line2": "का यात्री",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "रात की आख़िरी बस में, कंडक्टर ने कहा… आज कोई सवारी नहीं है। पर सुनील को, पीछे वाली सीट पर एक औरत दिखी।",
+      "theme": "night",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#2a9d8f"
+        }
+      ]
+    },
+    {
+      "text": "उसने कंडक्टर को बताया… पर कंडक्टर ने शीशे में देखकर सिर हिलाया। कोई नहीं है। फिर धीमे से बोला… सीट ख़ाली छोड़ देना।",
+      "theme": "dark",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#2a9d8f"
+        }
+      ]
+    },
+    {
+      "text": "बस श्मशान के पास रुकी। औरत उठी… और पहली बार सुनील की तरफ़ देखा। वो धीमे से बोली। बेटा, मेरी झोली उठा देना।",
+      "theme": "horror",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#2a9d8f",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#e5e5e5",
+          "x": 0.72,
+          "talks": true
+        }
+      ]
+    },
+    {
+      "text": "सुनील चीख़कर कंडक्टर की तरफ़ मुड़ा… पर कंडक्टर की सीट ख़ाली थी। और बस, अपने आप चल पड़ी।",
+      "theme": "horror",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#2a9d8f"
+        }
+      ]
+    },
+    {
+      "text": "सुबह डिपो वाले ने उसे बेहोश पाया… और बोला। भाई, ये बस तो आठ साल पहले हुए हादसे के बाद… कभी सड़क पर नहीं उतरी।",
+      "theme": "dark",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#2a9d8f"
+        }
+      ]
+    }
+  ],
+  "pitch": "+2Hz",
+  "scene_pad": 0.5
+}
