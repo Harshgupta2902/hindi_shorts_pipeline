@@ -1,0 +1,85 @@
+{
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "-6%",
+  "music": "mystery",
+  "meta": {
+    "title": "🗝️ हर शहर में जेब से मिलती थी एक रहस्यमयी चाबी… आख़िरी लॉकर में क्या था?",
+    "description": "हर शहर की सुबह जेब में एक पीतल की चाबी… और हर चाबी एक लॉकर तक ले जाती थी। आख़िरी लॉकर ने अमन की ज़िंदगी बदल दी। 😱\n\nयह एक Hindi mystery story (रहस्य कहानी) है। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। आपको क्या लगा, आख़िरी लॉकर में क्या होगा? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #MysteryStory #रहस्य #हिंदीकहानी",
+    "tags": "mystery key story, locker ki kahani, bichdi behan story, hindi kahani, mystery story in hindi, suspense story hindi, रहस्य कहानी, हिंदी कहानी, rahasya kahani, suspense kahani, animated story hindi, hindi cartoon story, hindi shorts, shorts story, kahani kothi, कहानी कोठी",
+    "pinned_comment": "आपको क्या लगा, आख़िरी लॉकर में क्या होगा? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "रहस्यमयी",
+    "line2": "चाबी",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "अमन जिस भी शहर जाता, सुबह उसकी जेब में एक पीतल की चाबी मिलती, जो उसने कभी ख़रीदी नहीं थी।",
+      "theme": "day",
+      "mood": "tense",
+      "prop": "box",
+      "chars": [
+        {
+          "shirt": "#2a9d8f"
+        }
+      ]
+    },
+    {
+      "text": "हर चाबी के साथ एक पर्ची होती: रेलवे स्टेशन, लॉकर नंबर सात। पाँच शहरों में उसने पाँच लॉकर खोले… और हर लॉकर में बस एक पुराना खिलौना मिला।",
+      "theme": "warm",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#2a9d8f"
+        }
+      ],
+      "prop": "letter"
+    },
+    {
+      "text": "छठे शहर में उसे बचपन की याद आई। वही खिलौने उसकी खोई हुई छोटी बहन के थे, जो सालों पहले मेले में बिछड़ गई थी।",
+      "theme": "night",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#2a9d8f"
+        }
+      ]
+    },
+    {
+      "text": "आख़िरी लॉकर में एक तस्वीर थी… और पीछे लिखा था: भैया, मैं यहीं इसी शहर में हूँ। नीचे एक पता भी था।",
+      "theme": "dawn",
+      "mood": "sad",
+      "prop": "box",
+      "chars": [
+        {
+          "shirt": "#2a9d8f"
+        }
+      ]
+    },
+    {
+      "text": "अमन उस पते… पर पहुँचा। दरवाज़ा खोलने वाली लड़की ने उसके हाथ की चाबी देखी, और रो पड़ी: भैया, इतनी देर क्यों लगाई?",
+      "theme": "warm",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#2a9d8f",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#ff9f1c",
+          "long_hair": true,
+          "hair": "#1d1d1d",
+          "x": 0.72,
+          "talks": true
+        }
+      ],
+      "prop": "door"
+    }
+  ],
+  "pitch": "+1Hz",
+  "scene_pad": 0.5
+}

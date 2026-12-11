@@ -1,0 +1,91 @@
+{
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "-11%",
+  "music": "emotional",
+  "meta": {
+    "title": "📖 मास्टरजी ने सात साल तक चुपचाप भरी उसकी फ़ीस… रजिस्टर देखकर रो पड़ा अफ़सर 😭",
+    "description": "मोहन की फ़ीस माफ़ हुई थी, ऐसा उसे लगा था… सालों बाद एक पुराने रजिस्टर ने बताया कि असल में क्या हुआ था। 🥹\n\nयह एक Hindi emotional story (भावुक कहानी) है। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। आपके किस टीचर ने आपकी ज़िंदगी बदली? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #EmotionalStory #दिलछूनेवालीकहानी #हिंदीकहानी",
+    "tags": "masterji ki kahani, teacher emotional story hindi, fees ki kahani, emotional story hindi, heart touching story, दिल छू लेने वाली कहानी, hindi moral story, hindi kahani, emotional kahani, bhavuk kahani, sad story hindi, animated story hindi, hindi shorts, kahani shorts, kahani kothi, कहानी कोठी",
+    "pinned_comment": "आपके किस टीचर ने आपकी ज़िंदगी बदली? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "मास्टरजी का",
+    "line2": "गुप्त रजिस्टर",
+    "mood": "sad",
+    "mouth": 0
+  },
+  "scenes": [
+    {
+      "text": "मोहन की पाँचवीं की फ़ीस तीन महीने से नहीं भरी गई थी… और उसे डर था कि अब स्कूल से नाम कट जाएगा।",
+      "theme": "day",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#2a9d8f"
+        }
+      ]
+    },
+    {
+      "text": "एक दिन मास्टरजी ने उसे बुलाकर कहा: मोहन, तुम्हारी फ़ीस माफ़ हो गई है। मोहन ने ख़ुशी से सिर झुका लिया, उसे क्या पता कि फ़ीस मास्टरजी की जेब से जा रही थी।",
+      "theme": "warm",
+      "mood": "soft",
+      "chars": [
+        {
+          "shirt": "#2a9d8f",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#6b705c",
+          "hair": "#d9d9d9",
+          "skin": "#e0ac69",
+          "x": 0.72,
+          "talks": true
+        }
+      ]
+    },
+    {
+      "text": "मोहन पढ़ता गया, बड़ा हुआ… और अफ़सर बन गया। जिस दिन मास्टरजी रिटायर हुए, उसी दिन वो उनके पास पहुँचा।",
+      "theme": "dawn",
+      "mood": "soft",
+      "chars": [
+        {
+          "shirt": "#2a9d8f"
+        }
+      ]
+    },
+    {
+      "text": "उनके पुराने बक्से में एक रजिस्टर मिला। हर महीने की तारीख़ के नीचे लिखा था: मोहन की फ़ीस, अपनी तनख़्वाह से। पूरे सात साल तक।",
+      "theme": "night",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#2a9d8f"
+        }
+      ],
+      "prop": "letter"
+    },
+    {
+      "text": "मोहन उनके पैरों में गिर पड़ा। मास्टरजी बोले: बेटा, तू अफ़सर बना, मेरी फ़ीस पूरी हो गई। मोहन ने उसी दिन मास्टरजी के नाम की छात्रवृत्ति शुरू की।",
+      "theme": "warm",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#2a9d8f",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#6b705c",
+          "hair": "#d9d9d9",
+          "skin": "#e0ac69",
+          "x": 0.72,
+          "talks": true
+        }
+      ]
+    }
+  ],
+  "pitch": "-5Hz",
+  "scene_pad": 0.55
+}

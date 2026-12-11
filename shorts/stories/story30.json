@@ -1,0 +1,99 @@
+{
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "-11%",
+  "music": "emotional",
+  "meta": {
+    "title": "🪔 दिवाली की रात दादी अम्मा का दरवाज़ा अँधेरे में था… फिर पिंकी आई 😭",
+    "description": "पूरे मोहल्ले में दिये जल रहे थे, पर एक झोपड़ी में अँधेरा था। छोटी पिंकी ने जो किया, उसने पूरी गली को रुला दिया। 🥹\n\nयह एक Hindi emotional story (भावुक कहानी) है। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। आप इस दिवाली किसके घर में रोशनी करेंगे? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #EmotionalStory #दिलछूनेवालीकहानी #हिंदीकहानी",
+    "tags": "diwali emotional story hindi, dadi amma ki kahani, diya kahani, emotional story hindi, heart touching story, दिल छू लेने वाली कहानी, hindi moral story, hindi kahani, emotional kahani, bhavuk kahani, sad story hindi, animated story hindi, hindi shorts, kahani shorts, kahani kothi, कहानी कोठी",
+    "pinned_comment": "आप इस दिवाली किसके घर में रोशनी करेंगे? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "अँधेरे घर में",
+    "line2": "दिवाली",
+    "mood": "sad",
+    "mouth": 0
+  },
+  "scenes": [
+    {
+      "text": "दिवाली की रात हर घर में दिये जल रहे थे… पर मोहल्ले की आख़िरी झोपड़ी में दादी अम्मा का दरवाज़ा अँधेरे में था।",
+      "theme": "night",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#ff006e",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ],
+      "prop": "door"
+    },
+    {
+      "text": "पिंकी ने खिड़की से देखा कि दादी अम्मा अकेली बैठी हैं। उसने अपने हिस्से के दो दिये उठाए… और भागकर उनके घर पहुँच गई।",
+      "theme": "warm",
+      "mood": "soft",
+      "chars": [
+        {
+          "shirt": "#ff006e",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ],
+      "prop": "window"
+    },
+    {
+      "text": "दादी अम्मा बोलीं: बेटी, अब मेरे लिए कौन दिवाली मनाएगा। मेरे अपने… तो सब बहुत पहले चले गए। पिंकी ने कहा: दादी, आज से मैं हूँ ना।",
+      "theme": "night",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#ff006e",
+          "long_hair": true,
+          "hair": "#1d1d1d",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#8d99ae",
+          "x": 0.72,
+          "talks": true
+        }
+      ]
+    },
+    {
+      "text": "पिंकी ने दरवाज़े… पर दिये रखे, और, फिर पूरे मोहल्ले के बच्चों को बुला लिया। थोड़ी ही देर में झोपड़ी रंगोली, मिठाइयों, और हँसी से भर गई।",
+      "theme": "warm",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#ff006e",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ],
+      "prop": "door"
+    },
+    {
+      "text": "दादी अम्मा की आँखों से आँसू बह निकले। उन्होंने काँपते हाथों से पिंकी का माथा चूमा: आज बरसों बाद लगा कि मेरे घर में भी दिवाली आई है।",
+      "theme": "dawn",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#ff006e",
+          "long_hair": true,
+          "hair": "#1d1d1d",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#8d99ae",
+          "x": 0.72,
+          "talks": true
+        }
+      ]
+    }
+  ],
+  "pitch": "-5Hz",
+  "scene_pad": 0.55
+}

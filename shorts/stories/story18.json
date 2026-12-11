@@ -1,0 +1,83 @@
+{
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "-11%",
+  "music": "emotional",
+  "meta": {
+    "title": "🪑 आख़िरी बेंच पर बैठने वाला बच्चा… और शर्मा सर का वो चश्मा 😭",
+    "description": "क्लास की आख़िरी बेंच पर बैठने वाले रवि को सब कमज़ोर समझते थे, पर एक टीचर ने असली वजह पहचान ली। 🥹\n\nयह एक Hindi emotional story (भावुक कहानी) है। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। आपकी ज़िंदगी में कौन-सा टीचर आपके लिए ऐसा था? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #EmotionalStory #दिलछूनेवालीकहानी #हिंदीकहानी",
+    "tags": "teacher student emotional story, last bench ki kahani, sharma sir, emotional story hindi, heart touching story, दिल छू लेने वाली कहानी, hindi moral story, hindi kahani, emotional kahani, bhavuk kahani, sad story hindi, animated story hindi, hindi shorts, kahani shorts, kahani kothi, कहानी कोठी",
+    "pinned_comment": "आपकी ज़िंदगी में कौन-सा टीचर आपके लिए ऐसा था? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "आख़िरी बेंच",
+    "line2": "वाला बच्चा",
+    "mood": "sad",
+    "mouth": 0
+  },
+  "scenes": [
+    {
+      "text": "रवि क्लास की आख़िरी बेंच… पर बैठता था, और सबको लगता था कि वो पढ़ाई में कमज़ोर है।",
+      "theme": "day",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#118ab2"
+        }
+      ]
+    },
+    {
+      "text": "शर्मा सर ने एक दिन ग़ौर किया कि रवि हर बार आँखें सिकोड़कर बोर्ड देखता है। उन्होंने उसे आगे बुलाया… और रवि की आँखों में आँसू आ गए।",
+      "theme": "warm",
+      "mood": "soft",
+      "chars": [
+        {
+          "shirt": "#118ab2"
+        }
+      ],
+      "prop": "letter"
+    },
+    {
+      "text": "रवि बोला: सर, मुझे बोर्ड ही नहीं दिखता… पर चश्मे के पैसे घर में नहीं हैं। शर्मा सर ने कुछ नहीं कहा, बस उसके कंधे पर हाथ रख दिया।",
+      "theme": "day",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#118ab2",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#6b705c",
+          "hair": "#d9d9d9",
+          "skin": "#e0ac69",
+          "x": 0.72,
+          "talks": true
+        }
+      ],
+      "prop": "letter"
+    },
+    {
+      "text": "अगले हफ़्ते रवि के हाथ में एक पैकेट था। उसमें नया चश्मा था। रवि ने पहली बार बोर्ड साफ़ देखा… और उसी साल पूरे स्कूल में अव्वल आया।",
+      "theme": "warm",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#118ab2"
+        }
+      ]
+    },
+    {
+      "text": "सालों बाद वही रवि उस स्कूल का प्रिंसिपल बना। पहले ही दिन उसने आख़िरी बेंच हटवाकर सारे बच्चों को आगे बैठाया… और शर्मा सर की तस्वीर के नीचे लिखवाया: जिसने मुझे देखना सिखाया।",
+      "theme": "dawn",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#118ab2"
+        }
+      ]
+    }
+  ],
+  "pitch": "-5Hz",
+  "scene_pad": 0.55
+}

@@ -1,0 +1,75 @@
+{
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "-5%",
+  "music": "horror",
+  "meta": {
+    "title": "🚪 हॉस्टल में बारह के बाद सीधे चौदह नंबर का कमरा… तेरह कहाँ गया? 😨",
+    "description": "हॉस्टल की तीसरी मंज़िल पर कमरा नंबर तेरह था ही नहीं… पर रात तीन बजकर तेरह मिनट पर ऋषभ ने उसे देख लिया। 😱\n\nयह एक Hindi horror story (डरावनी कहानी) है। ⚠️ डरावनी सामग्री: बच्चों के लिए नहीं। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। क्या आप रात 3:13 पर उस गलियारे में जाते? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #HindiHorror #डरावनीकहानी #हिंदीकहानी",
+    "tags": "hostel horror story hindi, room number 13, hostel bhoot kahani, hindi horror story, darawani kahani, डरावनी कहानी, horror story in hindi, bhutiya kahani, scary story hindi, hindi thriller, animated horror hindi, hindi horror shorts, horror shorts, kahani kothi, कहानी कोठी",
+    "pinned_comment": "क्या आप रात 3:13 पर उस गलियारे में जाते? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "हॉस्टल का",
+    "line2": "कमरा नंबर 13",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "हमारे हॉस्टल की तीसरी मंज़िल… पर बारह के बाद सीधे चौदह नंबर का कमरा था। तेरह नंबर था ही नहीं।",
+      "theme": "horror",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#7b2cbf"
+        }
+      ]
+    },
+    {
+      "text": "ऋषभ ने वार्डन से पूछा… तो वो डर गए: रात तीन बजकर तेरह मिनट के बाद उस गलियारे में कभी मत जाना।",
+      "theme": "dark",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#7b2cbf"
+        }
+      ]
+    },
+    {
+      "text": "जिज्ञासा में ऋषभ ठीक उसी समय वहाँ पहुँचा। बारह… और चौदह के बीच एक पुराना दरवाज़ा उभर आया, जिस पर लिखा था: तेरह।",
+      "theme": "night",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#7b2cbf"
+        }
+      ],
+      "prop": "door"
+    },
+    {
+      "text": "उसने दरवाज़ा खोला। अंदर क़तार से बारह बिस्तर लगे थे… और हर बिस्तर पर किसी पुराने छात्र का नाम खुदा था। तेरहवाँ बिस्तर ख़ाली था।",
+      "theme": "dark",
+      "mood": "scared",
+      "prop": "door",
+      "chars": [
+        {
+          "shirt": "#7b2cbf"
+        }
+      ]
+    },
+    {
+      "text": "उस बिस्तर… पर चमकती लकीरों में एक नाम उभरने लगा: ऋषभ। और पीछे से दरवाज़ा अपने आप बंद हो गया।",
+      "theme": "horror",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#7b2cbf"
+        }
+      ],
+      "prop": "door"
+    }
+  ],
+  "pitch": "+3Hz",
+  "scene_pad": 0.5
+}

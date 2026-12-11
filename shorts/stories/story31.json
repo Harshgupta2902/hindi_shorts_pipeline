@@ -1,0 +1,89 @@
+{
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "-6%",
+  "music": "mystery",
+  "meta": {
+    "title": "☔ हर बारिश में एक अजनबी छतरी तानकर चला जाता था… कौन था वो?",
+    "description": "हर बारिश में कोई अनजान शख़्स सिया के सिर पर छतरी तान देता और बिना बोले ग़ायब हो जाता। आख़िर में खुला एक दिल छू लेने वाला राज़। 🥹\n\nयह एक Hindi mystery story (रहस्य कहानी) है। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। क्या आपने कभी किसी अजनबी की मदद की है, जो आपको याद नहीं? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #MysteryStory #रहस्य #हिंदीकहानी",
+    "tags": "barish ki kahani, umbrella mystery, ajnabi ki chhatri, hindi kahani, mystery story in hindi, suspense story hindi, रहस्य कहानी, हिंदी कहानी, rahasya kahani, suspense kahani, animated story hindi, hindi cartoon story, hindi shorts, shorts story, kahani kothi, कहानी कोठी",
+    "pinned_comment": "क्या आपने कभी किसी अजनबी की मदद की है, जो आपको याद नहीं? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "अजनबी की",
+    "line2": "छतरी",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "बारिश में जब भी सिया बस स्टॉप… पर भीगती, एक अजनबी चुपचाप उसके सिर पर छतरी तान देता, और बिना बोले चला जाता।",
+      "theme": "night",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#ff7b00",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "हर बार सिया उसका चेहरा देखने की कोशिश करती… पर वो भीड़ में खो जाता। एक दिन उसने छतरी की डंडी पर एक नाम खुदा देखा।",
+      "theme": "day",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#ff7b00",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "नाम था: राजू। सिया चौंक गई, क्योंकि दस साल पहले इसी नाम के एक बच्चे को उसने नदी में डूबने से बचाया था।",
+      "theme": "warm",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#ff7b00",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "अगली बारिश में सिया ने उसका हाथ पकड़ लिया। एक नौजवान मुस्कुराया: दीदी, आपने मुझे बचाया था, अब हर बारिश में मैं आपको भीगने नहीं दूँगा।",
+      "theme": "dawn",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#ff7b00",
+          "long_hair": true,
+          "hair": "#1d1d1d",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#577590",
+          "x": 0.72,
+          "talks": true
+        }
+      ]
+    },
+    {
+      "text": "सिया की आँखें नम हो गईं… और बारिश की बूँदों में उसके आँसू छिप गए। उस दिन से बारिश में हमेशा दो छतरियाँ साथ चलती हैं।",
+      "theme": "warm",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#ff7b00",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    }
+  ],
+  "pitch": "+1Hz",
+  "scene_pad": 0.5
+}

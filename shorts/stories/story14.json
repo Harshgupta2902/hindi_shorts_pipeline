@@ -1,0 +1,89 @@
+{
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "-5%",
+  "music": "horror",
+  "meta": {
+    "title": "🪔 पुराने कुएँ से रात को आती है लोरी… राधा ने शॉल दी, और फिर जो हुआ 😨",
+    "description": "गाँव के पुराने कुएँ से हर रात एक लोरी और बच्चे के रोने की आवाज़ आती थी। राधा उसे देखने गई… और लौटकर कभी वैसी नहीं रही! 😱\n\nयह एक Hindi horror story (डरावनी कहानी) है। ⚠️ डरावनी सामग्री: बच्चों के लिए नहीं। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। क्या आप रात को उस कुएँ तक जाने की हिम्मत करते? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #HindiHorror #डरावनीकहानी #हिंदीकहानी",
+    "tags": "kuan horror story hindi, lori ki awaaz, gaon ki bhutiya kahani, hindi horror story, darawani kahani, डरावनी कहानी, horror story in hindi, bhutiya kahani, scary story hindi, hindi thriller, animated horror hindi, hindi horror shorts, horror shorts, kahani kothi, कहानी कोठी",
+    "pinned_comment": "क्या आप रात को उस कुएँ तक जाने की हिम्मत करते? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "कुएँ से",
+    "line2": "आती लोरी",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "हमारे गाँव के पुराने कुएँ से रात को एक लोरी सुनाई देती है… और उसके साथ किसी बच्चे के रोने की आवाज़ भी।",
+      "theme": "night",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#f4a261",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "राधा को लगा कोई बच्चा गिर गया है। वो लालटेन लेकर कुएँ तक पहुँची। मुंडेर… पर एक औरत पीठ किए बैठी थी, और गोद में कपड़े की गठरी लिए गा रही थी।",
+      "theme": "dark",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#f4a261",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "औरत ने बिना मुड़े कहा: मेरे बेटे को ठंड लग रही है, इसे अपनी शॉल उढ़ा दो। राधा ने शॉल उतारकर गठरी… पर डाल दी।",
+      "theme": "horror",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#f4a261",
+          "long_hair": true,
+          "hair": "#1d1d1d",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#e5e5e5",
+          "x": 0.72,
+          "talks": true
+        }
+      ]
+    },
+    {
+      "text": "गठरी हिली… और उसमें से किसी के हँसने की आवाज़ आई। जब राधा ने पीछे देखा तो वहाँ न औरत थी, न गठरी, सिर्फ़ कुएँ का काला पानी।",
+      "theme": "dark",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#f4a261",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "उस रात के बाद लोरी कुएँ से नहीं आती। अब वो राधा के अपने घर के झूले से आती है, जिसमें कोई बच्चा है ही नहीं।",
+      "theme": "night",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#f4a261",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    }
+  ],
+  "pitch": "+3Hz",
+  "scene_pad": 0.5
+}

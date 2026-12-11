@@ -1,0 +1,84 @@
+{
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "-6%",
+  "music": "mystery",
+  "meta": {
+    "title": "☕ दादाजी की कुर्सी पर रखी चाय रोज़ ख़ाली मिलती थी… फिर मिली वो पर्ची",
+    "description": "छत पर रखी दादाजी की पुरानी कुर्सी और उस पर रखी चाय… जो हर सुबह ख़ाली मिलती थी। आख़िर कौन पी रहा था? 🥹\n\nयह एक Hindi mystery story (रहस्य कहानी) है। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। आपके घर में कोई ऐसी चीज़ है जिसमें किसी अपने की याद बसी है? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #MysteryStory #रहस्य #हिंदीकहानी",
+    "tags": "dadaji ki kursi, chai mystery, emotional mystery story, hindi kahani, mystery story in hindi, suspense story hindi, रहस्य कहानी, हिंदी कहानी, rahasya kahani, suspense kahani, animated story hindi, hindi cartoon story, hindi shorts, shorts story, kahani kothi, कहानी कोठी",
+    "pinned_comment": "आपके घर में कोई ऐसी चीज़ है जिसमें किसी अपने की याद बसी है? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "ख़ाली कुर्सी",
+    "line2": "की चाय",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "आरती की छत… पर दादाजी की पुरानी कुर्सी रखी थी, और उस पर रखी चाय की प्याली रोज़ सुबह ख़ाली मिलती थी।",
+      "theme": "night",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#e63946",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "आरती ने सोचा, कोई पड़ोसी पीता होगा। उसने रात को चाय रखी… और छिपकर देखने बैठ गई। ठीक बारह बजे हल्की सी हवा चली।",
+      "theme": "warm",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#e63946",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "कुर्सी अपने आप थोड़ी हिली… और प्याली से उठती भाप बंद हो गई। कोई दिखा नहीं पर ऐसा लगा जैसे कोई चुपचाप वहाँ बैठा हो।",
+      "theme": "night",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#e63946",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "सुबह प्याली के नीचे एक पर्ची दबी थी। उसमें दादाजी की काँपती लिखावट में लिखा था: चाय अच्छी थी बिटिया, बस चीनी थोड़ी कम थी।",
+      "theme": "dawn",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#e63946",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ],
+      "prop": "letter"
+    },
+    {
+      "text": "आरती मुस्कुरा दी… पर आँखें भर आईं। उस दिन से वो रोज़ चाय में चीनी ज़्यादा डालकर रखती है।",
+      "theme": "warm",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#e63946",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ],
+      "prop": "letter"
+    }
+  ],
+  "pitch": "+1Hz",
+  "scene_pad": 0.5
+}

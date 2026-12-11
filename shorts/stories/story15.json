@@ -1,0 +1,85 @@
+{
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "-11%",
+  "music": "emotional",
+  "meta": {
+    "title": "✉️ दादाजी की अधूरी चिट्ठी… जिसे पोती ने पूरा किया 😭",
+    "description": "दादाजी के जाने के बाद सुमन को अलमारी में एक अधूरी चिट्ठी मिली, जो उसी के नाम थी। उसने उसे पूरा किया… और फिर खिड़की से एक हवा आई। 🥹\n\nयह एक Hindi emotional story (भावुक कहानी) है। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। आप अपने किसी अपने से आज क्या कहना चाहेंगे? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #EmotionalStory #दिलछूनेवालीकहानी #हिंदीकहानी",
+    "tags": "dadaji ki chitthi, adhuri chitthi kahani, grandfather emotional story hindi, emotional story hindi, heart touching story, दिल छू लेने वाली कहानी, hindi moral story, hindi kahani, emotional kahani, bhavuk kahani, sad story hindi, animated story hindi, hindi shorts, kahani shorts, kahani kothi, कहानी कोठी",
+    "pinned_comment": "आप अपने किसी अपने से आज क्या कहना चाहेंगे? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "दादाजी की",
+    "line2": "अधूरी चिट्ठी",
+    "mood": "sad",
+    "mouth": 0
+  },
+  "scenes": [
+    {
+      "text": "दादाजी के गुज़रने के बाद सुमन को उनकी अलमारी में एक अधूरी चिट्ठी मिली, जो उसी के नाम थी।",
+      "theme": "night",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#e63946",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ],
+      "prop": "letter"
+    },
+    {
+      "text": "चिट्ठी में लिखा था: प्रिय सुमन, तुझे बताना था कि मुझे तुझ पर बहुत गर्व है, और… बस यहीं पर चिट्ठी रुक गई थी।",
+      "theme": "dawn",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#e63946",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ],
+      "prop": "letter"
+    },
+    {
+      "text": "सुमन को याद आया कि उसने आख़िरी बार दादाजी से झगड़ा किया था… और उन्हें कभी जवाब नहीं दिया। अब वो एक अधूरे वाक्य के साथ बैठी थी।",
+      "theme": "night",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#e63946",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "उसने कलम उठाई… और उसी पन्ने पर आगे लिखा: और मुझे भी आप पर गर्व है, दादाजी। आपसे बहुत कुछ कहना बाक़ी रह गया।",
+      "theme": "warm",
+      "mood": "soft",
+      "chars": [
+        {
+          "shirt": "#e63946",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "उसने चिट्ठी को दादाजी की तस्वीर के पास रखा। उसी पल खिड़की से एक ठंडी हवा आई… और पन्ने हल्के से फड़फड़ा उठे, जैसे किसी ने उसे पढ़ लिया हो।",
+      "theme": "dawn",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#e63946",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ],
+      "prop": "letter"
+    }
+  ],
+  "pitch": "-5Hz",
+  "scene_pad": 0.55
+}

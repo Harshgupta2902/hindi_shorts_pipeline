@@ -1,0 +1,81 @@
+{
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "-5%",
+  "music": "horror",
+  "meta": {
+    "title": "🚕 कैब ड्राइवर की फ़ोटो बूढ़े की थी, पर गाड़ी जवान चला रहा था… 😨",
+    "description": "रात की कैब में ड्राइवर की फ़ोटो कुछ और थी और चेहरा कुछ और… पुल पर पहुँचकर उसने जो कहा, उससे तरुण की जान सूख गई! 😱\n\nयह एक Hindi horror story (डरावनी कहानी) है। ⚠️ डरावनी सामग्री: बच्चों के लिए नहीं। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। क्या आप रात में अनजान कैब लेते हैं? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #HindiHorror #डरावनीकहानी #हिंदीकहानी",
+    "tags": "cab horror story, raat ki cab, driver horror hindi, hindi horror story, darawani kahani, डरावनी कहानी, horror story in hindi, bhutiya kahani, scary story hindi, hindi thriller, animated horror hindi, hindi horror shorts, horror shorts, kahani kothi, कहानी कोठी",
+    "pinned_comment": "क्या आप रात में अनजान कैब लेते हैं? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "ऐप पर किसी और",
+    "line2": "की फ़ोटो",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "रात को बुक की गई कैब में ड्राइवर की फ़ोटो एक बूढ़े आदमी की थी… पर गाड़ी चला रहा था कोई जवान लड़का।",
+      "theme": "dark",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#3a86ff"
+        }
+      ]
+    },
+    {
+      "text": "तरुण ने नाम पूछा… तो ड्राइवर बोला: जी, वही नाम है जो ऐप में है। उसकी आवाज़ बहुत ठंडी थी, और पूरे रास्ते उसने पलकें तक नहीं झपकाईं।",
+      "theme": "night",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#3a86ff"
+        }
+      ]
+    },
+    {
+      "text": "एक सुनसान पुल… पर गाड़ी रुकी। ड्राइवर ने धीरे से कहा: साहब, मैं यहीं आठ साल पहले अपनी आख़िरी सवारी छोड़ने आया था। आज आप बहुत देर से मिले।",
+      "theme": "horror",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#3a86ff",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#0b0b0b",
+          "skin": "#1a1a1a",
+          "hair": "#000",
+          "x": 0.72,
+          "talks": true
+        }
+      ]
+    },
+    {
+      "text": "तरुण भागकर कार से उतरा… और पीछे मुड़ा तो वहाँ कोई कार नहीं थी। सड़क पर सिर्फ़ टूटी रेलिंग, और पुराने टायर के निशान थे।",
+      "theme": "dark",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#3a86ff"
+        }
+      ]
+    },
+    {
+      "text": "घर पहुँचकर उसने ऐप खोला। ट्रिप का स्टेटस था: पूरा हुआ। और ड्राइवर की रेटिंग के नीचे लिखा था: कृपया अगली बार भी मुझे ही बुलाएँ।",
+      "theme": "horror",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#3a86ff"
+        }
+      ]
+    }
+  ],
+  "pitch": "+3Hz",
+  "scene_pad": 0.5
+}

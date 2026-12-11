@@ -1,0 +1,82 @@
+{
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "-5%",
+  "music": "horror",
+  "meta": {
+    "title": "🎠 पार्क का ख़ाली झूला रात बारह बजे अपने आप झूलता है… कविता ने धक्का दिया 😨",
+    "description": "पार्क का झूला हर रात बिना हवा के झूलता था। कविता ने उसे रोकना चाहा… और झूले पर बैठी वो अदृश्य बच्ची बोल पड़ी! 😱\n\nयह एक Hindi horror story (डरावनी कहानी) है। ⚠️ डरावनी सामग्री: बच्चों के लिए नहीं। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। क्या आप रात को उस झूले को धक्का देते? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #HindiHorror #डरावनीकहानी #हिंदीकहानी",
+    "tags": "jhula horror story, park horror hindi, bhutiya jhula, hindi horror story, darawani kahani, डरावनी कहानी, horror story in hindi, bhutiya kahani, scary story hindi, hindi thriller, animated horror hindi, hindi horror shorts, horror shorts, kahani kothi, कहानी कोठी",
+    "pinned_comment": "क्या आप रात को उस झूले को धक्का देते? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "ख़ाली झूला",
+    "line2": "अपने आप",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "पार्क का ख़ाली झूला हर रात ठीक बारह बजे अपने आप झूलता है, भले ही हवा बिल्कुल न चल रही हो।",
+      "theme": "night",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#f72585",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "कविता ने सोचा कि ये कोई अंधविश्वास है। उसने झूले की ज़ंजीर पकड़कर रोकने की कोशिश की… पर झूला, और ज़ोर से हिलने लगा।",
+      "theme": "dark",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#f72585",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "तभी उसके कान में एक बच्ची की धीमी आवाज़ आई: दीदी, मुझे… और ऊँचा झुलाओ। झूले पर कोई नहीं था पर सीट दबी हुई थी।",
+      "theme": "horror",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#f72585",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "डरते-डरते कविता ने झूले को धक्का दिया। झूला हँसी की आवाज़ के साथ ऊँचा गया… और एक ठंडी साँस उसके कान से टकराई।",
+      "theme": "dark",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#f72585",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "अगली रात पार्क में दो झूले हिल रहे थे। दूसरे झूले के पास कविता की चप्पल पड़ी थी… और वो ख़ुद कहीं नहीं थी।",
+      "theme": "night",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#f72585",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    }
+  ],
+  "pitch": "+3Hz",
+  "scene_pad": 0.5
+}

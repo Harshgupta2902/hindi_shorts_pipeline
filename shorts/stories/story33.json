@@ -1,0 +1,83 @@
+{
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "-11%",
+  "music": "emotional",
+  "meta": {
+    "title": "🧶 माँ का बुना स्वेटर हमेशा बड़ा लगता था… वजह जानकर आँखें भर आईं 😭",
+    "description": "रश्मि को माँ का बुना स्वेटर कभी सही नाप का नहीं लगा… सालों बाद उसकी जेब की एक पर्ची ने सारा राज़ खोल दिया। 🥹\n\nयह एक Hindi emotional story (भावुक कहानी) है। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। आपके पास माँ की कौन-सी निशानी सबसे क़ीमती है? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #EmotionalStory #दिलछूनेवालीकहानी #हिंदीकहानी",
+    "tags": "maa ka sweater, maa ki kahani, sweater emotional story hindi, emotional story hindi, heart touching story, दिल छू लेने वाली कहानी, hindi moral story, hindi kahani, emotional kahani, bhavuk kahani, sad story hindi, animated story hindi, hindi shorts, kahani shorts, kahani kothi, कहानी कोठी",
+    "pinned_comment": "आपके पास माँ की कौन-सी निशानी सबसे क़ीमती है? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "माँ का बुना",
+    "line2": "बड़ा स्वेटर",
+    "mood": "sad",
+    "mouth": 0
+  },
+  "scenes": [
+    {
+      "text": "रश्मि को माँ का बुना हुआ पुराना स्वेटर कभी पसंद नहीं आया था, क्योंकि वो उसके नाप से हमेशा थोड़ा बड़ा होता था।",
+      "theme": "night",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#7209b7",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "माँ ने कहा था: बेटी, इसे संभालकर रखना, ये तेरे बड़े होने तक काम आएगा। रश्मि ने मुँह बनाया… और उसे अलमारी में रख दिया।",
+      "theme": "day",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#7209b7",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "सालों बाद माँ चली गईं। एक सर्दी की रात रश्मि को अलमारी में वही स्वेटर दिखा… और उसे पहनते ही पहली बार वो बिल्कुल सही नाप का लगा।",
+      "theme": "dawn",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#7209b7",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "उसकी जेब में एक पर्ची थी: मैंने इसे हर साल थोड़ा खोलकर लंबा किया है, ताकि मेरी बेटी बड़ी होकर भी इसमें मेरा प्यार महसूस करे।",
+      "theme": "warm",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#7209b7",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ],
+      "prop": "letter"
+    },
+    {
+      "text": "रश्मि ने स्वेटर को सीने से लगा लिया। आज उसकी अपनी बेटी वही स्वेटर पहनती है… और रश्मि कहती है: ये तेरी नानी का प्यार है।",
+      "theme": "warm",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#7209b7",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    }
+  ],
+  "pitch": "-5Hz",
+  "scene_pad": 0.55
+}

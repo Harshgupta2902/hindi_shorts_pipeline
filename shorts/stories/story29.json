@@ -1,0 +1,81 @@
+{
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "-5%",
+  "music": "horror",
+  "meta": {
+    "title": "🪜 बेसमेंट में सीढ़ियाँ बारह थीं… कल रात तेरह निकलीं! 😱",
+    "description": "घर के बेसमेंट में हमेशा बारह सीढ़ियाँ थीं, पर कल रात निखिल ने गिनीं तो तेरह निकलीं… और उसके बाद खाने की मेज़ पर एक पाँचवीं थाली लगी। 😨\n\nयह एक Hindi horror story (डरावनी कहानी) है। ⚠️ डरावनी सामग्री: बच्चों के लिए नहीं। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। आपके घर में ऐसी कोई अजीब बात हुई है? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #HindiHorror #डरावनीकहानी #हिंदीकहानी",
+    "tags": "basement horror hindi, 13vi seedhi, ghar ka bhoot, hindi horror story, darawani kahani, डरावनी कहानी, horror story in hindi, bhutiya kahani, scary story hindi, hindi thriller, animated horror hindi, hindi horror shorts, horror shorts, kahani kothi, कहानी कोठी",
+    "pinned_comment": "आपके घर में ऐसी कोई अजीब बात हुई है? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "तेरहवीं",
+    "line2": "सीढ़ी",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "हमारे घर के बेसमेंट में बारह सीढ़ियाँ हैं… पर कल रात निखिल ने गिनीं तो तेरह निकलीं।",
+      "theme": "dark",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#e76f51"
+        }
+      ]
+    },
+    {
+      "text": "उसने… फिर से गिना, फिर तेरह। जैसे ही उसने तेरहवीं सीढ़ी पर पैर रखा, नीचे अँधेरे से एक भारी आवाज़ आई: अब तुम गिने गए।",
+      "theme": "night",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#e76f51"
+        }
+      ]
+    },
+    {
+      "text": "निखिल भागकर ऊपर आया… और सबको बताया पर किसी ने यक़ीन नहीं किया। बस माँ बहुत देर तक चुप रहीं।",
+      "theme": "horror",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#e76f51"
+        }
+      ]
+    },
+    {
+      "text": "अगले दिन खाने की मेज़… पर माँ ने पाँच थालियाँ लगाईं। निखिल ने कहा: माँ, हम तो चार लोग हैं। माँ बोलीं: वो नीचे वाला भी तो हमारा ही है।",
+      "theme": "dawn",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#e76f51",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#d62828",
+          "long_hair": true,
+          "hair": "#1d1d1d",
+          "x": 0.72,
+          "talks": true
+        }
+      ]
+    },
+    {
+      "text": "निखिल ने मेज़ के नीचे झाँका… और पाँचवीं कुर्सी पर कोई बैठा था, जिसका चेहरा बिल्कुल उसके जैसा था।",
+      "theme": "dark",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#e76f51"
+        }
+      ]
+    }
+  ],
+  "pitch": "+3Hz",
+  "scene_pad": 0.5
+}

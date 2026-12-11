@@ -1,0 +1,92 @@
+{
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "-6%",
+  "music": "mystery",
+  "meta": {
+    "title": "💡 सामने वाले फ़्लैट की लाइट मदद माँग रही थी… पर बिजली तो कटी हुई थी!",
+    "description": "हर रात सामने वाले फ़्लैट की लाइट एक ही तरह जलती-बुझती थी… और सुधा ने उसका मतलब समझ लिया। फिर आया एक ख़ौफ़नाक मोड़! 😱\n\nयह एक Hindi mystery story (रहस्य कहानी) है। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। आपके हिसाब से वो लाइट कौन जला रहा था? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #MysteryStory #रहस्य #हिंदीकहानी",
+    "tags": "morse code story hindi, light mystery, bijli kata raaz, hindi kahani, mystery story in hindi, suspense story hindi, रहस्य कहानी, हिंदी कहानी, rahasya kahani, suspense kahani, animated story hindi, hindi cartoon story, hindi shorts, shorts story, kahani kothi, कहानी कोठी",
+    "pinned_comment": "आपके हिसाब से वो लाइट कौन जला रहा था? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "बिना बिजली",
+    "line2": "की रोशनी",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "सामने वाले फ़्लैट की लाइट हर रात एक ही तरह जलती-बुझती थी: दो बार छोटी, तीन बार लंबी।",
+      "theme": "night",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#7209b7",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "सुधा को मोर्स कोड आता था। उसने ग़ौर किया… तो समझ आया कि लाइट बार-बार एक ही शब्द कह रही है: मदद।",
+      "theme": "dark",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#7209b7",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "वो भागकर सामने वाले फ़्लैट पहुँची… और दरवाज़ा तुड़वाया। अंदर एक बुज़ुर्ग अंकल फ़र्श पर बेहोश पड़े थे। समय पर अस्पताल पहुँचाने से उनकी जान बच गई।",
+      "theme": "night",
+      "mood": "scared",
+      "prop": "door",
+      "chars": [
+        {
+          "shirt": "#7209b7",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "अंकल ने होश में आकर कहा: बेटी, मैं… तो तीन दिन से बेहोश था। बत्ती मैंने नहीं जलाई थी। सुधा हैरान रह गई।",
+      "theme": "dawn",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#7209b7",
+          "long_hair": true,
+          "hair": "#1d1d1d",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#6b705c",
+          "hair": "#d9d9d9",
+          "skin": "#e0ac69",
+          "x": 0.72,
+          "talks": true
+        }
+      ]
+    },
+    {
+      "text": "बिजली वाले ने मीटर देखकर कहा: मैडम, इस फ़्लैट की बिजली… तो पिछले तीन दिन से कटी हुई है। तो, फिर वो रोशनी जला कौन रहा था?",
+      "theme": "dark",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#7209b7",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    }
+  ],
+  "pitch": "+1Hz",
+  "scene_pad": 0.5
+}

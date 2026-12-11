@@ -1,0 +1,94 @@
+{
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "-6%",
+  "music": "mystery",
+  "meta": {
+    "title": "📱 फ़ोन की गैलरी में रोज़ एक नई फ़ोटो मिलती थी… जो उसने खींची ही नहीं थी",
+    "description": "हर सुबह वरुण की गैलरी में एक अनजान फ़ोटो आती थी, और आख़िरी फ़ोटो उसे एक कैफ़े तक ले गई। वहाँ उसका इंतज़ार कर रही थी एक हैरान करने वाली मुलाक़ात! 😍\n\nयह एक Hindi mystery story (रहस्य कहानी) है। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। क्या आपके साथ कभी कोई ऐसा अजीब इत्तेफ़ाक़ हुआ है? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #MysteryStory #रहस्य #हिंदीकहानी",
+    "tags": "gallery photo mystery, phone mystery story, anjaan photo kahani, hindi kahani, mystery story in hindi, suspense story hindi, रहस्य कहानी, हिंदी कहानी, rahasya kahani, suspense kahani, animated story hindi, hindi cartoon story, hindi shorts, shorts story, kahani kothi, कहानी कोठी",
+    "pinned_comment": "क्या आपके साथ कभी कोई ऐसा अजीब इत्तेफ़ाक़ हुआ है? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "गैलरी की",
+    "line2": "अनजान फ़ोटो",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "हर सुबह वरुण के फ़ोन की गैलरी में एक नई फ़ोटो मिलती थी, जो उसने कभी खींची ही नहीं थी।",
+      "theme": "night",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#4361ee"
+        }
+      ],
+      "prop": "phone"
+    },
+    {
+      "text": "पहली फ़ोटो में एक कैफ़े की खिड़की थी, दूसरी में बारिश, तीसरी में एक टूटी छतरी। चौथी फ़ोटो… पर लिखा था: कल, शाम पाँच बजे।",
+      "theme": "warm",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#4361ee"
+        }
+      ],
+      "prop": "window"
+    },
+    {
+      "text": "वरुण शाम को उसी कैफ़े पहुँचा। खिड़की के पास एक लड़की बैठी थी… और बाहर सचमुच बारिश शुरू हो गई।",
+      "theme": "day",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#4361ee"
+        }
+      ],
+      "prop": "window"
+    },
+    {
+      "text": "लड़की ने काँपते हाथ से अपना फ़ोन आगे बढ़ाया। उसकी गैलरी में भी वही सारी फ़ोटो थीं… और आख़िरी फ़ोटो में दोनों साथ बैठे थे।",
+      "theme": "warm",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#4361ee",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#f72585",
+          "long_hair": true,
+          "hair": "#1d1d1d",
+          "x": 0.72,
+          "talks": true
+        }
+      ],
+      "prop": "phone"
+    },
+    {
+      "text": "पायल बोली: तुम भी? वरुण हँस पड़ा। उस दिन के बाद गैलरी में कोई नई फ़ोटो नहीं आई, क्योंकि अब वो दोनों ख़ुद फ़ोटो खींचते हैं।",
+      "theme": "dawn",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#4361ee",
+          "x": 0.28,
+          "talks": true
+        },
+        {
+          "shirt": "#f72585",
+          "long_hair": true,
+          "hair": "#1d1d1d",
+          "x": 0.72,
+          "talks": false
+        }
+      ]
+    }
+  ],
+  "pitch": "+1Hz",
+  "scene_pad": 0.5
+}

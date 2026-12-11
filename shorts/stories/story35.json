@@ -1,0 +1,85 @@
+{
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "-5%",
+  "music": "horror",
+  "meta": {
+    "title": "🚪 रोज़ रात दरवाज़े पर तीन दस्तकें… आई-होल से देखा तो कोई नहीं! 😨",
+    "description": "हर रात दरवाज़े पर ठीक तीन बार दस्तक होती थी, पर बाहर कोई नहीं होता था… एक रात रेखा ने जवाब दे दिया। 😱\n\nयह एक Hindi horror story (डरावनी कहानी) है। ⚠️ डरावनी सामग्री: बच्चों के लिए नहीं। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। क्या आप रात को ऐसी दस्तक पर दरवाज़ा खोलते? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #HindiHorror #डरावनीकहानी #हिंदीकहानी",
+    "tags": "dastak horror story, darwaze pe dastak, raat ki awaaz, hindi horror story, darawani kahani, डरावनी कहानी, horror story in hindi, bhutiya kahani, scary story hindi, hindi thriller, animated horror hindi, hindi horror shorts, horror shorts, kahani kothi, कहानी कोठी",
+    "pinned_comment": "क्या आप रात को ऐसी दस्तक पर दरवाज़ा खोलते? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "तीन दस्तकें",
+    "line2": "बाहर कोई नहीं",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "रेखा के दरवाज़े… पर रोज़ रात ठीक तीन बार दस्तक होती थी पर आई-होल से देखने पर बाहर कोई नहीं होता था।",
+      "theme": "night",
+      "mood": "scared",
+      "prop": "door",
+      "chars": [
+        {
+          "shirt": "#9d4edd",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "एक रात उसने हिम्मत करके पूछा: कौन है? बाहर से एक औरत की आवाज़ आई: बेटी, दरवाज़ा खोल, मैं हूँ। रेखा की माँ को गुज़रे एक साल हो चुका था।",
+      "theme": "dark",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#9d4edd",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ],
+      "prop": "door"
+    },
+    {
+      "text": "आवाज़ बिल्कुल माँ जैसी थी। रेखा का हाथ कुंडी तक गया… पर तभी उसे याद आया कि माँ हमेशा उसे गुड़िया कहकर बुलाती थी, और आज उसने नहीं कहा।",
+      "theme": "night",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#9d4edd",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "उसने हाथ खींच लिया। आवाज़ अचानक भारी हो गई: अगली बार ज़रूर खोलेगी तू।",
+      "theme": "horror",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#9d4edd",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "सुबह पड़ोसन ने बताया: रात किसी ने मेरे दरवाज़े… पर भी तीन बार दस्तक दी, और पूछा, क्या रेखा अकेली घर पर है?",
+      "theme": "dawn",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#9d4edd",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ],
+      "prop": "door"
+    }
+  ],
+  "pitch": "+3Hz",
+  "scene_pad": 0.5
+}

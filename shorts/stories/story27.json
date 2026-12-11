@@ -1,0 +1,92 @@
+{
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "-11%",
+  "music": "emotional",
+  "meta": {
+    "title": "🚆 ट्रेन में बुज़ुर्ग को सीट दी और इंटरव्यू छूट गया… फिर दरवाज़ा खुला 😭",
+    "description": "इंटरव्यू के रास्ते में नितिन ने एक थके बुज़ुर्ग को अपनी सीट दे दी… और इसी वजह से उसका इंटरव्यू छूट गया। पर कहानी यहाँ ख़त्म नहीं हुई। 🥹\n\nयह एक Hindi emotional story (भावुक कहानी) है। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। क्या आप भी किसी की मदद के लिए अपना नुक़सान उठा लेते? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #EmotionalStory #दिलछूनेवालीकहानी #हिंदीकहानी",
+    "tags": "train me seat dena, kindness story hindi, interview ki kahani, emotional story hindi, heart touching story, दिल छू लेने वाली कहानी, hindi moral story, hindi kahani, emotional kahani, bhavuk kahani, sad story hindi, animated story hindi, hindi shorts, kahani shorts, kahani kothi, कहानी कोठी",
+    "pinned_comment": "क्या आप भी किसी की मदद के लिए अपना नुक़सान उठा लेते? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "सीट देने की",
+    "line2": "सज़ा या इनाम?",
+    "mood": "sad",
+    "mouth": 0
+  },
+  "scenes": [
+    {
+      "text": "भीड़ से भरी ट्रेन में नितिन ने एक थके हुए बुज़ुर्ग को अपनी सीट दे दी, जबकि वो ख़ुद इंटरव्यू के लिए जा रहा था।",
+      "theme": "day",
+      "mood": "soft",
+      "chars": [
+        {
+          "shirt": "#ff7b00"
+        }
+      ]
+    },
+    {
+      "text": "बुज़ुर्ग ने पूछा: बेटा, कहाँ जा रहे हो? नितिन ने बताया कि आज उसका बड़ी कंपनी में आख़िरी इंटरव्यू है… और चयन हुआ तो घर की सारी तकलीफ़ें दूर हो जाएँगी।",
+      "theme": "warm",
+      "mood": "soft",
+      "chars": [
+        {
+          "shirt": "#ff7b00",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#6b705c",
+          "hair": "#d9d9d9",
+          "skin": "#e0ac69",
+          "x": 0.72,
+          "talks": true
+        }
+      ]
+    },
+    {
+      "text": "ट्रेन देर हो गई। नितिन भागता हुआ कंपनी पहुँचा… पर इंटरव्यू का समय बीत चुका था। गार्ड ने कहा: अब दरवाज़ा बंद हो चुका है।",
+      "theme": "day",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#ff7b00"
+        }
+      ],
+      "prop": "door"
+    },
+    {
+      "text": "नितिन वहीं सीढ़ियों… पर बैठ गया। तभी एक कर्मचारी दौड़ता हुआ आया, और बोला: चेयरमैन साहब आपको अंदर बुला रहे हैं।",
+      "theme": "dawn",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#ff7b00"
+        }
+      ]
+    },
+    {
+      "text": "अंदर वही बुज़ुर्ग कुर्सी… पर बैठे थे। वो मुस्कुराकर बोले: मैं नौकरी देने से पहले इंसान को परखता हूँ। आज से तुम हमारे साथ हो।",
+      "theme": "warm",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#ff7b00",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#6b705c",
+          "hair": "#d9d9d9",
+          "skin": "#e0ac69",
+          "x": 0.72,
+          "talks": true
+        }
+      ],
+      "prop": "letter"
+    }
+  ],
+  "pitch": "-5Hz",
+  "scene_pad": 0.55
+}

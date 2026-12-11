@@ -1,0 +1,72 @@
+{
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "-5%",
+  "music": "horror",
+  "meta": {
+    "title": "📹 वीडियो कॉल पर दोस्त बोला: तेरे पीछे कौन खड़ा है? 😱",
+    "description": "रात की वीडियो कॉल में दोस्त चुप हो गया और काँपकर पूछा: तेरे पीछे कौन खड़ा है? विशाल अकेला था… या नहीं? 😨\n\nयह एक Hindi horror story (डरावनी कहानी) है। ⚠️ डरावनी सामग्री: बच्चों के लिए नहीं। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। क्या आप कॉल के बाद अकेले सो पाते? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #HindiHorror #डरावनीकहानी #हिंदीकहानी",
+    "tags": "video call horror story, tera peeche kaun, hindi horror shorts, hindi horror story, darawani kahani, डरावनी कहानी, horror story in hindi, bhutiya kahani, scary story hindi, hindi thriller, animated horror hindi, hindi horror shorts, horror shorts, kahani kothi, कहानी कोठी",
+    "pinned_comment": "क्या आप कॉल के बाद अकेले सो पाते? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "कॉल पर",
+    "line2": "पीछे कौन?",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "रात को वीडियो कॉल… पर विशाल का दोस्त अचानक चुप हो गया और काँपती आवाज़ में बोला: तेरे पीछे कौन खड़ा है?",
+      "theme": "night",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#4361ee"
+        }
+      ]
+    },
+    {
+      "text": "विशाल कमरे में अकेला था। उसने पलटकर देखा… तो वहाँ दीवार के सिवा कुछ नहीं था। दोस्त बोला: लेकिन स्क्रीन पर एक आदमी तेरे बिल्कुल पीछे खड़ा है।",
+      "theme": "dark",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#4361ee"
+        }
+      ]
+    },
+    {
+      "text": "विशाल ने कैमरा घुमाकर पूरा कमरा दिखाया। कमरा ख़ाली था… पर जैसे ही वो वापस स्क्रीन की तरफ़ मुड़ा, कॉल पर वो आदमी उसके कंधे पर झुका दिख रहा था।",
+      "theme": "horror",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#4361ee"
+        }
+      ]
+    },
+    {
+      "text": "कॉल कट गई। कुछ देर बाद दोस्त ने एक स्क्रीनशॉट भेजा… और लिखा: इसे देख, फिर बाहर भाग जा।",
+      "theme": "dark",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#4361ee"
+        }
+      ]
+    },
+    {
+      "text": "स्क्रीनशॉट में विशाल के पीछे खड़े आदमी का चेहरा साफ़ था। वो बिल्कुल विशाल जैसा था, बस उसकी आँखें बंद थीं… और होंठों पर हल्की मुस्कान थी।",
+      "theme": "horror",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#4361ee"
+        }
+      ]
+    }
+  ],
+  "pitch": "+3Hz",
+  "scene_pad": 0.5
+}

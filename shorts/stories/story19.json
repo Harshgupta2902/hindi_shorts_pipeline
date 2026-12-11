@@ -1,0 +1,73 @@
+{
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "-6%",
+  "music": "mystery",
+  "meta": {
+    "title": "📻 रेडियो पर सुनाई दी अपनी ही आवाज़… जो कल की ख़बर बता रही थी!",
+    "description": "रात दो बजे पुराने रेडियो पर तनय को अपनी ही आवाज़ सुनाई दी, और वो कल की ख़बर पढ़ रही थी। फिर जो हुआ, उसने सबको चौंका दिया! 😱\n\nयह एक Hindi mystery story (रहस्य कहानी) है। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। अगर आपको अपनी आवाज़ में कल की ख़बर सुनाई दे, तो क्या आप मानेंगे? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #MysteryStory #रहस्य #हिंदीकहानी",
+    "tags": "radio mystery story, kal ki khabar, purana radio kahani, hindi kahani, mystery story in hindi, suspense story hindi, रहस्य कहानी, हिंदी कहानी, rahasya kahani, suspense kahani, animated story hindi, hindi cartoon story, hindi shorts, shorts story, kahani kothi, कहानी कोठी",
+    "pinned_comment": "अगर आपको अपनी आवाज़ में कल की ख़बर सुनाई दे, तो क्या आप मानेंगे? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "रेडियो पर",
+    "line2": "अपनी आवाज़",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "रात दो बजे पुराने रेडियो… पर तनय को अपनी ही आवाज़ सुनाई दी, और वो अगले दिन की ख़बर पढ़ रही थी।",
+      "theme": "night",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#f4a261"
+        }
+      ]
+    },
+    {
+      "text": "आवाज़ ने कहा: कल सुबह दस बजे शहर का पुराना पुल गिर जाएगा। तनय हँस पड़ा… पर रेडियो अपने आप बंद हो गया।",
+      "theme": "dark",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#f4a261"
+        }
+      ]
+    },
+    {
+      "text": "सुबह उसका मन नहीं माना। उसने पुलिस को फ़ोन किया… और पुल बंद करवा दिया। ठीक दस बजे पुल सचमुच गिर गया।",
+      "theme": "dawn",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#f4a261"
+        }
+      ],
+      "prop": "phone"
+    },
+    {
+      "text": "उस रात रेडियो… फिर बजा। इस बार आवाज़ बोली: धन्यवाद, इस बार तुमने मेरी बात सुन ली।",
+      "theme": "night",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#f4a261"
+        }
+      ]
+    },
+    {
+      "text": "तनय काँप गया। उसने पूछा: इस बार का क्या मतलब? रेडियो ने कहा: पिछली बार तुमने नहीं सुना था… और तुम पुल पर थे।",
+      "theme": "dark",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#f4a261"
+        }
+      ]
+    }
+  ],
+  "pitch": "+1Hz",
+  "scene_pad": 0.5
+}

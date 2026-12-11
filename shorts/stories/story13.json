@@ -1,0 +1,84 @@
+{
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "-6%",
+  "pitch": "+1Hz",
+  "scene_pad": 0.5,
+  "music": "mystery",
+  "meta": {
+    "title": "📸 फ़ैमिली फ़ोटो में हर साल एक अनजान चेहरा बढ़ रहा था… फिर तख़्ती दिखी!",
+    "description": "हर साल की फ़ैमिली फ़ोटो में एक अनजान चेहरा थोड़ा और क़रीब आता गया… और इस बार उसके हाथ में एक चेतावनी थी। 😱\n\nयह एक Hindi mystery story (रहस्य कहानी) है। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। आपके हिसाब से वो चेहरा किसका था? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #MysteryStory #रहस्य #हिंदीकहानी",
+    "tags": "family photo mystery, photo me anjaan chehra, diwali photo kahani, hindi kahani, mystery story in hindi, suspense story hindi, रहस्य कहानी, हिंदी कहानी, rahasya kahani, suspense kahani, animated story hindi, hindi cartoon story, hindi shorts, shorts story, kahani kothi, कहानी कोठी",
+    "pinned_comment": "आपके हिसाब से वो चेहरा किसका था? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "फ़ोटो में",
+    "line2": "अनजान चेहरा",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "हर साल दिवाली पर, हमारे परिवार की एक फ़ोटो खिंचती थी… और हर साल उसमें, एक अनजान चेहरा थोड़ा और क़रीब आता गया।",
+      "theme": "warm",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#9d4edd",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "पहले साल वो चेहरा, दूर पीछे धुंधला था। दूसरे साल थोड़ा क़रीब… और तीसरे साल, बिल्कुल मीरा के कंधे के पीछे।",
+      "theme": "dark",
+      "mood": "scared",
+      "chars": [
+        {
+          "shirt": "#9d4edd",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "इस बार चेहरा सबसे आगे था… और उसके हाथ में एक तख़्ती थी। उस पर लिखा था। आज रात, इस घर में मत रुकना।",
+      "theme": "night",
+      "mood": "scared",
+      "prop": "letter",
+      "chars": [
+        {
+          "shirt": "#9d4edd",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "मीरा ने डरते-डरते, पूरे परिवार को बाहर निकाल लिया। आधी रात को… पुरानी छत भरभराकर गिर पड़ी।",
+      "theme": "dark",
+      "mood": "tense",
+      "prop": "door",
+      "chars": [
+        {
+          "shirt": "#9d4edd",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "मलबे के बीच, फ़ोटो फ़्रेम सलामत मिला। उसमें अब वो चेहरा मुस्कुरा रहा था… और नीचे लिखा था। परिवार की हिफ़ाज़त, मेरी ज़िम्मेदारी है।",
+      "theme": "dawn",
+      "mood": "soft",
+      "chars": [
+        {
+          "shirt": "#9d4edd",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    }
+  ]
+}

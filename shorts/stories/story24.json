@@ -1,0 +1,92 @@
+{
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "-11%",
+  "music": "emotional",
+  "meta": {
+    "title": "🧵 राखी डाक से भेजी… और दरवाज़े की घंटी बजी! 😭",
+    "description": "इस बार फ़ौजी भैया घर नहीं आ सके, तो गुड्डी ने राखी डाक से भेज दी। पर राखी के दिन जो हुआ, उसने सबको रुला दिया। 🥹\n\nयह एक Hindi emotional story (भावुक कहानी) है। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। आपका भाई या बहन आपके लिए क्या मायने रखता है? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #EmotionalStory #दिलछूनेवालीकहानी #हिंदीकहानी",
+    "tags": "rakhi kahani, fauji bhai behan story, raksha bandhan emotional, emotional story hindi, heart touching story, दिल छू लेने वाली कहानी, hindi moral story, hindi kahani, emotional kahani, bhavuk kahani, sad story hindi, animated story hindi, hindi shorts, kahani shorts, kahani kothi, कहानी कोठी",
+    "pinned_comment": "आपका भाई या बहन आपके लिए क्या मायने रखता है? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "सरहद से",
+    "line2": "आया भैया",
+    "mood": "sad",
+    "mouth": 0
+  },
+  "scenes": [
+    {
+      "text": "हर साल गुड्डी अपने फ़ौजी भैया की कलाई… पर राखी बाँधती थी पर इस बार वो सरहद से घर नहीं आ सके।",
+      "theme": "day",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#f72585",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "उसने बड़े प्यार से एक राखी डाक से भेज दी… और साथ में चिट्ठी लिखी: भैया, मैं पूजा की थाली तब तक सजाकर रखूँगी जब तक आप नहीं आ जाते।",
+      "theme": "night",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#f72585",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ],
+      "prop": "letter"
+    },
+    {
+      "text": "राखी का दिन आया… तो गुड्डी ने थाली में दिया जलाया, और भैया की तस्वीर के सामने बैठ गई। उसकी आँख से एक आँसू राखी पर गिर पड़ा।",
+      "theme": "dawn",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#f72585",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ]
+    },
+    {
+      "text": "उसी पल दरवाज़े की घंटी बजी। गुड्डी ने चौंककर दरवाज़ा खोला… तो सामने फ़ौजी वर्दी में उसके भैया खड़े मुस्कुरा रहे थे।",
+      "theme": "warm",
+      "mood": "soft",
+      "chars": [
+        {
+          "shirt": "#f72585",
+          "long_hair": true,
+          "hair": "#1d1d1d"
+        }
+      ],
+      "prop": "door"
+    },
+    {
+      "text": "भैया बोले: तेरी चिट्ठी मिली… और छुट्टी भी। फिर उन्होंने अपना हाथ आगे बढ़ा दिया: चल, अब बाँध दे, मेरी बहना। गुड्डी रोते-रोते हँस पड़ी।",
+      "theme": "warm",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#f72585",
+          "long_hair": true,
+          "hair": "#1d1d1d",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#3a5a40",
+          "x": 0.72,
+          "talks": true
+        }
+      ],
+      "prop": "letter"
+    }
+  ],
+  "pitch": "-5Hz",
+  "scene_pad": 0.55
+}

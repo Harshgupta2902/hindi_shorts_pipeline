@@ -1,0 +1,89 @@
+{
+  "voice": "hi-IN-SwaraNeural",
+  "rate": "-6%",
+  "music": "mystery",
+  "meta": {
+    "title": "📞 लावारिस फ़ोन में सिर्फ़ एक नंबर था: घर… लगाया तो माँ की आवाज़ आई!",
+    "description": "बस स्टैंड पर मिला एक लावारिस फ़ोन, जिसमें बस एक नंबर सेव था। उसे लगाते ही दीपक की ज़िंदगी बदल गई। 🥹\n\nयह एक Hindi mystery story (रहस्य कहानी) है। अंत तक देखिए!\n\n🔔 कहानी कोठी पर रोज़ 3 नई हिंदी कहानियाँ: रहस्य, डर और दिल छू लेने वाली।\n👍 पसंद आए तो लाइक और शेयर करें। अगर आपको ऐसा फ़ोन मिले, तो क्या आप वो नंबर लगाएँगे? कमेंट में बताइए।",
+    "hashtags": "#Shorts #HindiStory #MysteryStory #रहस्य #हिंदीकहानी",
+    "tags": "lawaris phone story, maa ki awaaz, bus stand ki kahani, hindi kahani, mystery story in hindi, suspense story hindi, रहस्य कहानी, हिंदी कहानी, rahasya kahani, suspense kahani, animated story hindi, hindi cartoon story, hindi shorts, shorts story, kahani kothi, कहानी कोठी",
+    "pinned_comment": "अगर आपको ऐसा फ़ोन मिले, तो क्या आप वो नंबर लगाएँगे? कमेंट में बताइए। 👇"
+  },
+  "thumb": {
+    "line1": "लावारिस फ़ोन",
+    "line2": "माँ की आवाज़",
+    "mood": "scared",
+    "mouth": 5
+  },
+  "scenes": [
+    {
+      "text": "बस स्टैंड… पर दीपक को एक लावारिस फ़ोन मिला, जिसमें सिर्फ़ एक नंबर सेव था: घर।",
+      "theme": "day",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#1d3557"
+        }
+      ],
+      "prop": "phone"
+    },
+    {
+      "text": "उसने नंबर दबाया… तो एक बूढ़ी आवाज़ आई: बेटा, कहाँ है तू? तीन साल से रोज़ तेरा नंबर लगाती हूँ, किसी ने उठाया ही नहीं।",
+      "theme": "warm",
+      "mood": "tense",
+      "chars": [
+        {
+          "shirt": "#1d3557",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#8d99ae",
+          "x": 0.72,
+          "talks": true
+        }
+      ]
+    },
+    {
+      "text": "दीपक ने पता पूछा… और अगले दिन उनके घर पहुँचा। दरवाज़े पर एक बूढ़ी माँ बैठी थीं, जो हर शाम उसी फ़ोन के सामने रोती थीं।",
+      "theme": "dawn",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#1d3557"
+        }
+      ],
+      "prop": "door"
+    },
+    {
+      "text": "माँ ने बताया कि उनका बेटा तीन साल पहले एक हादसे में बिछड़ गया था… और उसका फ़ोन तब से खो गया था। आज पहली बार किसी ने जवाब दिया।",
+      "theme": "night",
+      "mood": "sad",
+      "chars": [
+        {
+          "shirt": "#1d3557",
+          "x": 0.28,
+          "talks": false
+        },
+        {
+          "shirt": "#8d99ae",
+          "x": 0.72,
+          "talks": true
+        }
+      ],
+      "prop": "phone"
+    },
+    {
+      "text": "माँ ने दीपक का हाथ थामा: तू मेरा बेटा… तो नहीं पर तेरी आवाज़ बहुत अपनी लगी। दीपक ने कहा: माँ, आज से मैं हूँ ना।",
+      "theme": "dawn",
+      "mood": "happy",
+      "chars": [
+        {
+          "shirt": "#1d3557"
+        }
+      ]
+    }
+  ],
+  "pitch": "+1Hz",
+  "scene_pad": 0.5
+}
